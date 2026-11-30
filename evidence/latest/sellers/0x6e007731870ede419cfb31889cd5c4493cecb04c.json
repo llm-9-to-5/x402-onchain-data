@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-22",
-  "window_end": "2026-11-29",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-22.json.gz, 2026-11-23.json.gz, 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz)",
-  "data_sha256": "7dfd5297e06079224afe1fdb5a3da1d6041f2096e03afb3bb7bbdc95dba5de96"
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-30",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-23.json.gz, 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz)",
+  "data_sha256": "2cd25073d568be867d30242eec13280415555f2f1760d1f7439353a2f5882bc7"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x6e007731870ede419cfb31889cd5c4493cecb04c",
   "counts": {
-   "payments": 496,
+   "payments": 478,
    "distinct_outside_wallets": 52,
-   "returning_wallets": 12,
-   "returning_payments": 454
+   "returning_wallets": 16,
+   "returning_payments": 442
   },
-  "returning_wallet_share_by_payments": 0.915323,
-  "returning_wallet_share_by_wallets": 0.230769,
-  "crawler_payer_share_by_payments": 0.576613,
+  "returning_wallet_share_by_payments": 0.924686,
+  "returning_wallet_share_by_wallets": 0.307692,
+  "crawler_payer_share_by_payments": 0.491632,
   "crawler_payer_share_by_payers": 0.173077,
   "threshold_verdicts": [
    {
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x6e007731870ede419cfb31889cd5c4493cecb04c",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "35b918d9f27cba623a82ff05af44f8d98268bdbb4cd81bfa26f4b0bbc48de216"
+  "payload_sha256": "a6c841259f5d7f37945ba02d526f5c9865eb24a60e95aaa42c929eadb59a1197"
  }
 }

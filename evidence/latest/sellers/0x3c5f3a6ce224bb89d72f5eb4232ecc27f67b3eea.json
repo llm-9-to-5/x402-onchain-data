@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-22",
-  "window_end": "2026-11-29",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-22.json.gz, 2026-11-23.json.gz, 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz)",
-  "data_sha256": "7dfd5297e06079224afe1fdb5a3da1d6041f2096e03afb3bb7bbdc95dba5de96"
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-30",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-23.json.gz, 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz)",
+  "data_sha256": "2cd25073d568be867d30242eec13280415555f2f1760d1f7439353a2f5882bc7"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x3c5f3a6ce224bb89d72f5eb4232ecc27f67b3eea",
   "counts": {
-   "payments": 110,
-   "distinct_outside_wallets": 11,
-   "returning_wallets": 3,
-   "returning_payments": 89
+   "payments": 109,
+   "distinct_outside_wallets": 9,
+   "returning_wallets": 5,
+   "returning_payments": 94
   },
-  "returning_wallet_share_by_payments": 0.809091,
-  "returning_wallet_share_by_wallets": 0.272727,
-  "crawler_payer_share_by_payments": 0.172727,
-  "crawler_payer_share_by_payers": 0.545455,
+  "returning_wallet_share_by_payments": 0.862385,
+  "returning_wallet_share_by_wallets": 0.555556,
+  "crawler_payer_share_by_payments": 0.183486,
+  "crawler_payer_share_by_payers": 0.666667,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -81,7 +81,7 @@
    {
     "threshold": "small_seller_20_wallet_bar_series",
     "window": "whole_series",
-    "observed": 11,
+    "observed": 9,
     "verdict": "below_bar"
    }
   ]
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x3c5f3a6ce224bb89d72f5eb4232ecc27f67b3eea",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "19395074d868ad9a168ebcb069ce67b3da2a35065244704ae5dae714f7b10abc"
+  "payload_sha256": "d3e838af81e91661272da0426efbfe597390d4d005d8eadcefc8fdeb2f14851d"
  }
 }
