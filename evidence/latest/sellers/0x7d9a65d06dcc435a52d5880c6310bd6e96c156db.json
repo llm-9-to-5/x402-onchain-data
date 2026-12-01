@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-23",
-  "window_end": "2026-11-30",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-23.json.gz, 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz)",
-  "data_sha256": "2cd25073d568be867d30242eec13280415555f2f1760d1f7439353a2f5882bc7"
+  "window_start": "2026-11-24",
+  "window_end": "2026-12-01",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz)",
+  "data_sha256": "5b28cbe450f0fe97b66f2ee08ac971d0967de55f391f7e6e29d11b47acdc5808"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x7d9a65d06dcc435a52d5880c6310bd6e96c156db",
   "counts": {
-   "payments": 18,
+   "payments": 15,
    "distinct_outside_wallets": 5,
    "returning_wallets": 1,
-   "returning_payments": 10
+   "returning_payments": 7
   },
-  "returning_wallet_share_by_payments": 0.555556,
+  "returning_wallet_share_by_payments": 0.466667,
   "returning_wallet_share_by_wallets": 0.2,
-  "crawler_payer_share_by_payments": 0.722222,
-  "crawler_payer_share_by_payers": 0.6,
+  "crawler_payer_share_by_payments": 0.733333,
+  "crawler_payer_share_by_payers": 0.8,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x7d9a65d06dcc435a52d5880c6310bd6e96c156db",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "601ac9aeb71766919fb7e5cc87cfaeb95512c25877d6bbc79a9997599b05dc41"
+  "payload_sha256": "6e93623403ddad7e40fbfa45c2cae1887ed61da682c517787c446c337b9ca3a4"
  }
 }
