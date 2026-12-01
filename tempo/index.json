@@ -197,7 +197,25 @@
     "usd": 413.08,
     "payers": 53
    }
+  },
+  "2026-11-30": {
+   "total": 255.81,
+   "crawler_probes": 67.67,
+   "small_sellers": 101.63,
+   "round_trip_loops": 65.92,
+   "closed_fleets": 7.08,
+   "one_pay_per_wallet": 0.55,
+   "real": 12.96,
+   "payers": 2490,
+   "real_sellers": 6,
+   "real_wallets": 193,
+   "all_mpp_usd": 688.67,
+   "ousd": {
+    "charges": 850,
+    "usd": 391.01,
+    "payers": 34
+   }
   }
  },
- "updated": "2026-11-30T01:51:51Z"
+ "updated": "2026-12-01T02:28:13Z"
 }
