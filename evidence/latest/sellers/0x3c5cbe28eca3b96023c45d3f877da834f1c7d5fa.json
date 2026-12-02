@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-24",
-  "window_end": "2026-12-01",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz)",
-  "data_sha256": "5b28cbe450f0fe97b66f2ee08ac971d0967de55f391f7e6e29d11b47acdc5808"
+  "window_start": "2026-11-25",
+  "window_end": "2026-12-02",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz)",
+  "data_sha256": "a612edb303a0d0e63768fe24f3a5f69f140513c9c92119e55cfe78298424c74b"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x3c5cbe28eca3b96023c45d3f877da834f1c7d5fa",
   "counts": {
-   "payments": 3251,
+   "payments": 3219,
    "distinct_outside_wallets": 22,
-   "returning_wallets": 10,
-   "returning_payments": 3123
+   "returning_wallets": 9,
+   "returning_payments": 3089
   },
-  "returning_wallet_share_by_payments": 0.960627,
-  "returning_wallet_share_by_wallets": 0.454545,
-  "crawler_payer_share_by_payments": 0.00892,
+  "returning_wallet_share_by_payments": 0.959615,
+  "returning_wallet_share_by_wallets": 0.409091,
+  "crawler_payer_share_by_payments": 0.007766,
   "crawler_payer_share_by_payers": 0.363636,
   "threshold_verdicts": [
    {
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x3c5cbe28eca3b96023c45d3f877da834f1c7d5fa",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "02ccd746944810298de12b2e084f0d8c72d081c4a704e586634871f18f938b2a"
+  "payload_sha256": "074fb3c9136b516b87597fbc58256f3274db001dc9090f639ac9e38d3972bf94"
  }
 }

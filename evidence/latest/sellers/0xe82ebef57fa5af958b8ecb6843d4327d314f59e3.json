@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-24",
-  "window_end": "2026-12-01",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-24.json.gz, 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz)",
-  "data_sha256": "5b28cbe450f0fe97b66f2ee08ac971d0967de55f391f7e6e29d11b47acdc5808"
+  "window_start": "2026-11-25",
+  "window_end": "2026-12-02",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz)",
+  "data_sha256": "a612edb303a0d0e63768fe24f3a5f69f140513c9c92119e55cfe78298424c74b"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0xe82ebef57fa5af958b8ecb6843d4327d314f59e3",
   "counts": {
-   "payments": 216,
+   "payments": 208,
    "distinct_outside_wallets": 13,
    "returning_wallets": 5,
-   "returning_payments": 206
+   "returning_payments": 198
   },
-  "returning_wallet_share_by_payments": 0.953704,
+  "returning_wallet_share_by_payments": 0.951923,
   "returning_wallet_share_by_wallets": 0.384615,
-  "crawler_payer_share_by_payments": 0.046296,
-  "crawler_payer_share_by_payers": 0.538462,
+  "crawler_payer_share_by_payments": 0.052885,
+  "crawler_payer_share_by_payers": 0.615385,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xe82ebef57fa5af958b8ecb6843d4327d314f59e3",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "345f08a17dc0e700d320a30e562e59ac62163a1698ea2577a86daf81d7f053f3"
+  "payload_sha256": "b8611d5008b934d3385dad32d5a0b042b3c7b3ff657560b135ffe254b83ed1f5"
  }
 }
