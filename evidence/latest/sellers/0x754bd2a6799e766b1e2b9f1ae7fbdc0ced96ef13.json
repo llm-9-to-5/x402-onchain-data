@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-25",
-  "window_end": "2026-12-02",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-25.json.gz, 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz)",
-  "data_sha256": "a612edb303a0d0e63768fe24f3a5f69f140513c9c92119e55cfe78298424c74b"
+  "window_start": "2026-11-26",
+  "window_end": "2026-12-03",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-26.json.gz, 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz, 2026-12-02.json.gz)",
+  "data_sha256": "62814e03ffb81ace8630fc494b0b39599d5db0d32eb3a413f00f6034ca895a45"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13",
   "counts": {
-   "payments": 1108,
+   "payments": 1106,
    "distinct_outside_wallets": 13,
    "returning_wallets": 7,
-   "returning_payments": 1069
+   "returning_payments": 1067
   },
-  "returning_wallet_share_by_payments": 0.964801,
+  "returning_wallet_share_by_payments": 0.964738,
   "returning_wallet_share_by_wallets": 0.538462,
-  "crawler_payer_share_by_payments": 0.008123,
-  "crawler_payer_share_by_payers": 0.384615,
+  "crawler_payer_share_by_payments": 0.006329,
+  "crawler_payer_share_by_payers": 0.307692,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "c4c69f333981d95b6e4902bba979e4c2f8351cb1e0df3b639ad0ec99b0168795"
+  "payload_sha256": "2e01c97fe57ea096f4d6d2efc38bda72516e601a0ef3c97049f250a6518e24e7"
  }
 }
