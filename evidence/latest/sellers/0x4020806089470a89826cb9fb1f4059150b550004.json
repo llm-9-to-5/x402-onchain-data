@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-04",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz, 2026-12-02.json.gz, 2026-12-03.json.gz)",
-  "data_sha256": "d8c1b2efd895ee9c48eff7ef3ea0a7932bd9bb99c1813f381eecbae0b8409859"
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-05",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz, 2026-12-02.json.gz, 2026-12-03.json.gz, 2026-12-04.json.gz)",
+  "data_sha256": "3c14ac35aa6301c5c1a110aed00a862ab5bdf1006489b4c2d2ead8450b4da762"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x4020806089470a89826cb9fb1f4059150b550004",
   "counts": {
-   "payments": 189,
+   "payments": 172,
    "distinct_outside_wallets": 16,
    "returning_wallets": 11,
-   "returning_payments": 182
+   "returning_payments": 165
   },
-  "returning_wallet_share_by_payments": 0.962963,
+  "returning_wallet_share_by_payments": 0.959302,
   "returning_wallet_share_by_wallets": 0.6875,
-  "crawler_payer_share_by_payments": 0,
-  "crawler_payer_share_by_payers": 0,
+  "crawler_payer_share_by_payments": 0.005814,
+  "crawler_payer_share_by_payers": 0.0625,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x4020806089470a89826cb9fb1f4059150b550004",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "6c6b8ac1de46b733acde7bc015b0902a893d3d55b6ea4349c56185b13029b26b"
+  "payload_sha256": "0e038ecabebb83795e0fee21c19536ae2aff6df6c4403801867f5b858c80a04b"
  }
 }

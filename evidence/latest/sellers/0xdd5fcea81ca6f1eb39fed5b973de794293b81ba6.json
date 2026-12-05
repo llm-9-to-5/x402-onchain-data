@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-04",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-27.json.gz, 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz, 2026-12-02.json.gz, 2026-12-03.json.gz)",
-  "data_sha256": "d8c1b2efd895ee9c48eff7ef3ea0a7932bd9bb99c1813f381eecbae0b8409859"
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-05",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-28.json.gz, 2026-11-29.json.gz, 2026-11-30.json.gz, 2026-12-01.json.gz, 2026-12-02.json.gz, 2026-12-03.json.gz, 2026-12-04.json.gz)",
+  "data_sha256": "3c14ac35aa6301c5c1a110aed00a862ab5bdf1006489b4c2d2ead8450b4da762"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0xdd5fcea81ca6f1eb39fed5b973de794293b81ba6",
   "counts": {
-   "payments": 88,
+   "payments": 91,
    "distinct_outside_wallets": 10,
    "returning_wallets": 5,
-   "returning_payments": 81
+   "returning_payments": 84
   },
-  "returning_wallet_share_by_payments": 0.920455,
+  "returning_wallet_share_by_payments": 0.923077,
   "returning_wallet_share_by_wallets": 0.5,
-  "crawler_payer_share_by_payments": 0.193182,
+  "crawler_payer_share_by_payments": 0.186813,
   "crawler_payer_share_by_payers": 0.7,
   "threshold_verdicts": [
    {
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xdd5fcea81ca6f1eb39fed5b973de794293b81ba6",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "0115f743eebd34811f4c78cbad98ac99c76b65a81754baed44996fdad608c253"
+  "payload_sha256": "b7abb2a561c9e2796c8d8f714f6ebcc1d5498130ddb85aba9f45ab0d06a91d7d"
  }
 }
