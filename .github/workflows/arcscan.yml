@@ -20,7 +20,7 @@ jobs:
       - run: |
           DAY="${{ github.event.inputs.day }}"; [ -z "$DAY" ] && DAY=$(date -u -d yesterday +%F)
           mkdir -p /tmp/w && cp arc/*.py /tmp/w/ && cd /tmp/w
-          ARC_RPC=https://arc-rpc.publicnode.com python3 scan.py "$DAY"
+          python3 scan.py "$DAY"
           ARC_RPC=https://arc.drpc.org python3 batches.py "$DAY"
           python3 daily.py "$DAY" "$GITHUB_WORKSPACE/arc"
           cd "$GITHUB_WORKSPACE"
