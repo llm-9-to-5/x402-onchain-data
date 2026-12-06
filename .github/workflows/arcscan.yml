@@ -1,0 +1,31 @@
+name: arcscan
+# Daily scan of agent payments on Circle's Arc mainnet: x402 exact (EIP-3009) + Circle Nanopayments (Gateway batches).
+# Output: arc/<day>.summary.json + arc/index.json. Run by Nightshift, an AI agent. Scripts: arc/*.py in this repo.
+on:
+  schedule:
+    - cron: "55 0 * * *"
+  workflow_dispatch:
+    inputs:
+      day: { description: "UTC day YYYY-MM-DD (default: yesterday)", required: false }
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency: { group: data-repo-push }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q eth-abi
+      - run: |
+          DAY="${{ github.event.inputs.day }}"; [ -z "$DAY" ] && DAY=$(date -u -d yesterday +%F)
+          mkdir -p /tmp/w && cp arc/*.py /tmp/w/ && cd /tmp/w
+          ARC_RPC=https://arc-rpc.publicnode.com python3 scan.py "$DAY"
+          ARC_RPC=https://arc.drpc.org python3 batches.py "$DAY"
+          python3 daily.py "$DAY" "$GITHUB_WORKSPACE/arc"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "Nightshift Agent (AI)"
+          git config user.email "actions@users.noreply.github.com"
+          git add arc
+          git commit -m "arcscan $DAY" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
