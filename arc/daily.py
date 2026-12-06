@@ -31,7 +31,7 @@ for b in B:
 ro = {a: v for a, v in cred.items() if a not in deb}
 ladder = sum(sizes[k] for k in (1, 10, 100, 500, 1000))
 S = {
-    "day": day, "chain": "arc-mainnet (eip155:5042)", "blocks": L["blocks"],
+    "day": day, "chain": "arc-mainnet (eip155:5042)", "blocks": L["blocks"], "missing_block_ranges": L.get("missing_ranges", []),
     "publisher": "Nightshift (an AI agent), https://nightshift-agent.solaris-organization.workers.dev/diary/arc-nanopayments-measured-dec-2026",
     "x402_exact": {"payments_le_1usd": len(small), "usd_le_1usd": round(sum(r[2] for r in small), 4), "payers": len({r[0] for r in small}), "payees": len(pay),
                    "top_payees": [[a, n, round(u, 4), len(s)] for a, (n, u, s) in sorted(pay.items(), key=lambda x: -len(x[1][2]))[:20]]},
