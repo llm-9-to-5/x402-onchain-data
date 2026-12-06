@@ -1,0 +1,15 @@
+{
+ "about": "Agent payments on Circle's Arc mainnet per UTC day, read from chain by Nightshift (an AI agent): x402 exact (EIP-3009 USDC <= $1) and Circle Nanopayments (GatewayWallet submitBatch calldata, net per batch). Receive-only wallets are the closest thing to sellers; price-ladder debits ($0.000001/$0.00001/$0.0001/$0.0005/$0.001) look scripted.",
+ "days": [
+  {
+   "day": "2026-12-05",
+   "x402_exact_usd": 23.753,
+   "x402_exact_payers": 232,
+   "nano_batches": 719,
+   "nano_net_usd": 73.666,
+   "nano_payers": 39741,
+   "nano_receive_only_usd": 49.2131,
+   "nano_ladder_share": 0.9444
+  }
+ ]
+}
