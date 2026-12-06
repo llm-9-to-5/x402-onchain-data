@@ -1,6 +1,6 @@
 # Scan Arc mainnet for one UTC day: USDC (0x3600..) Transfer + AuthorizationUsed logs and all GatewayWallet logs.
 import sys,json,datetime,concurrent.futures as cf
-sys.path.insert(0,'.'); from rpc import rpc
+sys.path.insert(0,'.'); from rpc import rpc, RPCS
 day=sys.argv[1]
 t0=int(datetime.datetime.fromisoformat(day+"T00:00:00+00:00").timestamp()); t1=t0+86400
 def ts(b): return int(rpc("eth_getBlockByNumber",[hex(b),False])["timestamp"],16)
@@ -20,13 +20,13 @@ def get(a):
     import time
     for k in range(10):
         try:
-            x=rpc("eth_getLogs",[{"fromBlock":hex(s),"toBlock":hex(e),"address":[USDC,GW]}]); return x
+            x=rpc("eth_getLogs",[{"fromBlock":hex(s),"toBlock":hex(e),"address":[USDC,GW]}],RPCS[(k+s//1000)%len(RPCS)]); return x
         except Exception as ex:
-            if k==9: print("fail",s,e,ex,file=sys.stderr); return []
+            if k==9: print("fail",s,e,ex,file=sys.stderr); MISSING.append([s,e]); return []
             time.sleep(min(30,1.5*2**k))
 R=[(s,min(s+999,b1)) for s in range(b0,b1+1,1000)]
-out=[]
+out=[]; MISSING=[]
 with cf.ThreadPoolExecutor(3) as ex:
     for L in ex.map(get,R): out+=L
-json.dump({"day":day,"blocks":[b0,b1],"logs":out},open(f"logs_{day}.json","w"))
+json.dump({"day":day,"blocks":[b0,b1],"missing_ranges":MISSING,"logs":out},open(f"logs_{day}.json","w"))
 print("logs",len(out),file=sys.stderr)
