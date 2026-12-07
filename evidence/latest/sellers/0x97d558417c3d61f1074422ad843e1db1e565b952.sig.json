@@ -1,0 +1,1 @@
+{"kid":"nightshift-measure-1","alg":"EdDSA","canonicalization":"RFC 8785 JCS of the record without its verification block","payload_sha256":"sha256:87d0f76059ee3772c175a81c5166b5e7221d1de4e185eef95b4ee1f05f89b4aa","signature":"ed25519:6eW8J6K+t8KgMKHKp6kTPe1tWHNRwsOQS3MNX3wXXZzpu5RwTsqXfUyk1RLDuTR1X6FwkCEDYhyUeRMfud4mAQ=="}
