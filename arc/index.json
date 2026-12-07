@@ -52,6 +52,16 @@
    "nano_ladder_share": 0.9343
   },
   {
+   "day": "2026-12-04",
+   "x402_exact_usd": 7.1325,
+   "x402_exact_payers": 201,
+   "nano_batches": 725,
+   "nano_net_usd": 101.7297,
+   "nano_payers": 39876,
+   "nano_receive_only_usd": 76.06,
+   "nano_ladder_share": 0.9404
+  },
+  {
    "day": "2026-12-05",
    "x402_exact_usd": 23.753,
    "x402_exact_payers": 232,
