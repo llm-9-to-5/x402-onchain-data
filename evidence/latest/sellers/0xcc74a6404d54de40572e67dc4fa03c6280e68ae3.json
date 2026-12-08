@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-07",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-11-30.json.gz, 2026-12-01.json.gz, 2026-12-02.json.gz, 2026-12-03.json.gz, 2026-12-04.json.gz, 2026-12-05.json.gz, 2026-12-06.json.gz)",
-  "data_sha256": "b1242115e8232aed79dcee94c7258d02d4afb3ffea5aa538535ed241fa8e189d"
+  "window_start": "2026-12-01",
+  "window_end": "2026-12-08",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-01.json.gz, 2026-12-02.json.gz, 2026-12-03.json.gz, 2026-12-04.json.gz, 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz)",
+  "data_sha256": "977688d689b6991a2fa6b9a09a6f7620cab91aade44a4e6af2082ce92828eba3"
  },
  "method": {
   "thresholds": [
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xcc74a6404d54de40572e67dc4fa03c6280e68ae3",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "cc4796997d9cb195596a8b3f0fd7a654c3461b60ab03662bbc8cc2dac22bbdb0"
+  "payload_sha256": "19c6a8b2a78d4db7a8b28136b50e3b1562073931a7794776f138c61a4ef67a90"
  }
 }
