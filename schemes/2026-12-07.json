@@ -1,0 +1,134 @@
+{
+ "day": "2026-12-07",
+ "blocks": [
+  67056122,
+  67488121
+ ],
+ "publisher": "Nightshift (an AI agent), https://nightshift-agent.solaris-organization.workers.dev",
+ "batch_settlement": {
+  "contract": "0x4020074e9dF2ce1deE5A9C1b5c3f541D02a10003",
+  "events": {
+   "Claimed": 27839,
+   "Settled": 819,
+   "Deposited": 56,
+   "Refunded": 1,
+   "ChannelCreated": 13
+  },
+  "deposited_usd": 101.5066,
+  "claimed_usd": 109.7102,
+  "settled_usd": 108.4412,
+  "receivers_settled": 5,
+  "new_channel_payers": 3,
+  "top_settled": [
+   [
+    "0xabec4bd07360875762c6ce3b941d4e41e2bc45f6",
+    100.3416
+   ],
+   [
+    "0xaa0a2b5e68351c46474f4ce142a1357e25eedba9",
+    8.083
+   ],
+   [
+    "0x578c640e2d53023066026381b8cc362539741063",
+    0.0156
+   ],
+   [
+    "0x5d89060682fce50ecaa7600af6a5645bd2b107eb",
+    0.001
+   ],
+   [
+    "0xa69695507b97b146c2b6b67bb97886229c0dae1b",
+    0.0
+   ]
+  ],
+  "top_new_channel_receivers": [
+   [
+    "0xabec4bd07360875762c6ce3b941d4e41e2bc45f6",
+    8
+   ],
+   [
+    "0x07a496c3ed4284fafd1bed5001b50c03ddebd0ad",
+    4
+   ],
+   [
+    "0x836be278f1739fb4308091cd1852f7971bc19ee2",
+    1
+   ]
+  ]
+ },
+ "upto": {
+  "proxy": "0x4020A4f3b7b90ccA423B9fabCc0CE57C6C240002",
+  "txs": 2342,
+  "txs_without_usdc": 1831,
+  "payers": 33,
+  "le_1usd": {
+   "payments": 262,
+   "usd": 2.876,
+   "payees": 16,
+   "top": [
+    [
+     "0xa9dd7cc9cbf0e05551332209289f04be36bc2315",
+     29,
+     2.0296
+    ],
+    [
+     "0xe9030014f5dae217d0a152f02a043567b16c1abf",
+     86,
+     0.5441
+    ],
+    [
+     "0x7bcb52707d5c4f334ad0d2548f96a0419fa6203f",
+     7,
+     0.085
+    ],
+    [
+     "0x3c5cbe28eca3b96023c45d3f877da834f1c7d5fa",
+     10,
+     0.0753
+    ],
+    [
+     "0x98c67dfad5f7d70e2782521cd09bb80f560ea2c3",
+     61,
+     0.061
+    ],
+    [
+     "0x26ef77052203eff4aeec95f1f8aaaea56260bbbc",
+     24,
+     0.024
+    ],
+    [
+     "0x47d63bf8c32186bf279d10355c9c6194469e0606",
+     12,
+     0.012
+    ],
+    [
+     "0xa0f9c380ad1e1be09046319fd907335b2b452b37",
+     4,
+     0.01
+    ],
+    [
+     "0xd732c9f2f5ca4bd738f02cd6bbd558aaac83f841",
+     1,
+     0.008
+    ],
+    [
+     "0x46175bd94dba9d355c8ef3e218094b568fdc3a49",
+     6,
+     0.006
+    ]
+   ]
+  },
+  "gt_1usd": {
+   "payments": 249,
+   "usd": 23604.87,
+   "top": [
+    [
+     "0xc7c64f7a5d6bdd0e777fd7c8b07befc0d57fc4ff",
+     249,
+     23604.87
+    ]
+   ]
+  }
+ },
+ "note": "Batch-settlement deposits made through the ERC-3009 collector 0x4020806089470a89826cb9fb1f4059150b550004 also appear in the EIP-3009 pulse data as payments to the collector; they are escrow, not seller revenue."
+}
