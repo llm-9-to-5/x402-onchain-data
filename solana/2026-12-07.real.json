@@ -1,0 +1,43 @@
+{
+ "day": "2026-12-07",
+ "total": 49.44,
+ "ax1_contest": 0,
+ "ax1_partner_quests": 0,
+ "crawler_probes": 1.89,
+ "small_sellers": 42.57,
+ "closed_fleets": 0,
+ "one_pay_per_wallet": 0,
+ "real": 4.98,
+ "real_sellers": 1,
+ "real_wallets": 20,
+ "real_share": 0.1008,
+ "top_real": [
+  [
+   "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+   4.98,
+   20
+  ]
+ ],
+ "source": "solscan",
+ "chain": "solana",
+ "crawlers": [
+  {
+   "wallet": "EpYHbnkq6hdPPCoBhQ4hGPH5Gxq1GjuZW5o1ogkfJdrg",
+   "recipients": 25,
+   "usd": 0.344
+  },
+  {
+   "wallet": "9VaAPD1CPE4i8pquaRwE7LvZXMmvGdgffD4Q8xJgaQRu",
+   "recipients": 65,
+   "usd": 1.545
+  }
+ ],
+ "thresholds": {
+  "crawler_min_recipients": 20,
+  "small_seller_min_wallets": 20,
+  "closed_fleet_min_returning": 0.95,
+  "closed_fleet_min_exclusive": 0.95,
+  "one_pay_min_wallets": 50,
+  "one_pay_max_pays_per_wallet": 1.05
+ }
+}
