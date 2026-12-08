@@ -80,6 +80,16 @@
    "nano_payers": 39907,
    "nano_receive_only_usd": 75.8148,
    "nano_ladder_share": 0.9415
+  },
+  {
+   "day": "2026-12-07",
+   "x402_exact_usd": 16.7683,
+   "x402_exact_payers": 32,
+   "nano_batches": 720,
+   "nano_net_usd": 93.156,
+   "nano_payers": 39219,
+   "nano_receive_only_usd": 68.8659,
+   "nano_ladder_share": 0.9454
   }
  ]
 }
