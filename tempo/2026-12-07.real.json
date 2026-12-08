@@ -1,0 +1,122 @@
+{
+ "day": "2026-12-07",
+ "chain": "tempo",
+ "blocks": [
+  52594084,
+  52754623
+ ],
+ "total": 319.64,
+ "crawler_probes": 87.4,
+ "small_sellers": 122.43,
+ "round_trip_loops": 75.91,
+ "closed_fleets": 7.2,
+ "one_pay_per_wallet": 0.54,
+ "real": 26.17,
+ "payers": 2792,
+ "real_sellers": 7,
+ "real_wallets": 265,
+ "all_mpp_usd": 370.16,
+ "non_mpp_memo_transfers": 4170,
+ "top_real": [
+  {
+   "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+   "usd": 11.08,
+   "wallets": 24,
+   "returning": 0.21,
+   "exclusive": 0.96,
+   "servers": [
+    "0x200d772b5cacddc2dee0"
+   ]
+  },
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 8.52,
+   "wallets": 116,
+   "returning": 0.41,
+   "exclusive": 0.48,
+   "servers": [
+    "perplexity.mpp.paywithlocus.com",
+    "apollo.mpp.paywithlocus.com",
+    "alphavantage.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0x3883936e78ab5254078a998a3937664bd7d70e46",
+   "usd": 2.97,
+   "wallets": 33,
+   "returning": 1.0,
+   "exclusive": 0.39,
+   "servers": [
+    "0x34b0aeb03b4891634541"
+   ]
+  },
+  {
+   "payTo": "0x4dfbc274fd84b67dfcb4b01a188c37ad28177a95",
+   "usd": 2.95,
+   "wallets": 43,
+   "returning": 0.0,
+   "exclusive": 1.0,
+   "servers": [
+    "cloud.trycorpus.ai"
+   ]
+  },
+  {
+   "payTo": "0x440b9265f96f5f81c1ef765016c430f752289559",
+   "usd": 0.36,
+   "wallets": 36,
+   "returning": 0.5,
+   "exclusive": 0.0,
+   "servers": [
+    "0xeccc0b025c19d40e6093"
+   ]
+  },
+  {
+   "payTo": "0x41a802b9022ba48c4b31caa5111f6ee4607b3e08",
+   "usd": 0.26,
+   "wallets": 21,
+   "returning": 0.0,
+   "exclusive": 0.19,
+   "servers": [
+    "daily-financial-word.vercel.app"
+   ]
+  },
+  {
+   "payTo": "0x7f51327a5a0927815dcca531aa97ec7252354091",
+   "usd": 0.03,
+   "wallets": 28,
+   "returning": 0.0,
+   "exclusive": 1.0,
+   "servers": [
+    "alchemy.com"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 753,
+  "usd": 24.95,
+  "payers": 31,
+  "top": [
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 24.58
+   },
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 0.23
+   },
+   {
+    "payTo": "0x518bf15af45668cdee47859c0549e2e569a662ab",
+    "name": "",
+    "usd": 0.14
+   },
+   {
+    "payTo": "0xc3ae56dd0f5c6de189ad195e542ffce37a70ed04",
+    "name": "x402.telnyx.com",
+    "usd": 0.0
+   }
+  ]
+ }
+}
