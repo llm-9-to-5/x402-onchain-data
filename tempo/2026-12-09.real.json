@@ -1,0 +1,107 @@
+{
+ "day": "2026-12-09",
+ "chain": "tempo",
+ "blocks": [
+  52915147,
+  53076325
+ ],
+ "total": 190.15,
+ "crawler_probes": 17.67,
+ "small_sellers": 51.26,
+ "round_trip_loops": 75.96,
+ "closed_fleets": 7.22,
+ "one_pay_per_wallet": 0.55,
+ "real": 37.49,
+ "payers": 2675,
+ "real_sellers": 5,
+ "real_wallets": 206,
+ "all_mpp_usd": 213.98,
+ "non_mpp_memo_transfers": 5940,
+ "top_real": [
+  {
+   "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+   "usd": 25.71,
+   "wallets": 21,
+   "returning": 0.33,
+   "exclusive": 1.0,
+   "servers": [
+    "0x200d772b5cacddc2dee0"
+   ]
+  },
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 8.81,
+   "wallets": 127,
+   "returning": 0.43,
+   "exclusive": 0.47,
+   "servers": [
+    "perplexity.mpp.paywithlocus.com",
+    "coingecko.mpp.paywithlocus.com",
+    "alphavantage.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0x3883936e78ab5254078a998a3937664bd7d70e46",
+   "usd": 2.52,
+   "wallets": 28,
+   "returning": 1.0,
+   "exclusive": 0.57,
+   "servers": [
+    "0x34b0aeb03b4891634541"
+   ]
+  },
+  {
+   "payTo": "0x440b9265f96f5f81c1ef765016c430f752289559",
+   "usd": 0.4,
+   "wallets": 40,
+   "returning": 0.57,
+   "exclusive": 0.0,
+   "servers": [
+    "0xeccc0b025c19d40e6093"
+   ]
+  },
+  {
+   "payTo": "0x4bafaae3442454bce41b51877017170d2d461ebe",
+   "usd": 0.04,
+   "wallets": 39,
+   "returning": 0.21,
+   "exclusive": 0.51,
+   "servers": [
+    "funding-rates.data-mpp.cloud"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 1376,
+  "usd": 44.76,
+  "payers": 30,
+  "top": [
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 41.21
+   },
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 2.85
+   },
+   {
+    "payTo": "0xd2a952059ba8ce5da7405d0d21b105fcf34b78df",
+    "name": "",
+    "usd": 0.55
+   },
+   {
+    "payTo": "0x518bf15af45668cdee47859c0549e2e569a662ab",
+    "name": "",
+    "usd": 0.13
+   },
+   {
+    "payTo": "0x58c4494fee5b418295b04682282924f284f2693b",
+    "name": "",
+    "usd": 0.01
+   }
+  ]
+ }
+}
