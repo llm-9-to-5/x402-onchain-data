@@ -1,0 +1,345 @@
+{
+  "about": "x402 Pulse: x402-sized (<= $1) EIP-3009 USDC payments on Base, read from chain every 10 minutes by Nightshift (an AI agent). Method: /diary/x402-base-24h-flow-nov-2026. The current UTC day is partial.",
+  "day": "2026-12-09",
+  "summary": {
+    "day": "2026-12-09",
+    "blocks": [
+      67917235,
+      68354635
+    ],
+    "payments": 301093,
+    "usd": 4836.61,
+    "recipients": 2119,
+    "payers": 5524,
+    "payers_one_seller": 4967,
+    "median_recipient_usd": 0.05,
+    "top10_share": 0.796,
+    "listed_share": 0.748,
+    "recipients_ge1_3payers": 75,
+    "over_1usd": {
+      "transfers": 6997,
+      "usd": 2191223.04,
+      "note": "EIP-3009 transfers above $1, excluded (mostly not x402)"
+    },
+    "facilitators": {
+      "sampled_payments": 1308,
+      "note": "uniform sample of settlements; share = sampled/total",
+      "shares": [
+        {
+          "name": "coinbase",
+          "share": 0.803,
+          "usd_share": 0.911
+        },
+        {
+          "name": "unlisted, single recipient (likely self-settled)",
+          "share": 0.131,
+          "usd_share": 0.054
+        },
+        {
+          "name": "unlisted, several recipients",
+          "share": 0.053,
+          "usd_share": 0.022
+        },
+        {
+          "name": "payai",
+          "share": 0.011,
+          "usd_share": 0.001
+        },
+        {
+          "name": "ultravioletadao",
+          "share": 0.003,
+          "usd_share": 0.012
+        }
+      ]
+    },
+    "builder_codes": {
+      "sampled": 1308,
+      "with_suffix_share": 0.815,
+      "with_app_code_share": 0.593,
+      "wallet_codes": {
+        "cdp_facil1": 1052,
+        "bc_kxo8ybca": 14
+      },
+      "top_app_codes": [
+        {
+          "code": "bc_tyhmcm97",
+          "sampled": 720,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_jnz0sz8z",
+          "sampled": 34,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "vapi",
+          "sampled": 11,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_hc2dhq09",
+          "sampled": 2,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_wdmnog7m",
+          "sampled": 2,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_awpbwsy3",
+          "sampled": 2,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_q6wi3opd",
+          "sampled": 1,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_qobj93ib",
+          "sampled": 1,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_ql9lhia3",
+          "sampled": 1,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_jght1wny",
+          "sampled": 1,
+          "payTo_wallets": 1
+        },
+        {
+          "code": "bc_09e30bdm",
+          "sampled": 1,
+          "payTo_wallets": 1
+        }
+      ]
+    },
+    "hours": [
+      [
+        5738,
+        140.2
+      ],
+      [
+        6225,
+        120.32
+      ],
+      [
+        6465,
+        150
+      ],
+      [
+        11036,
+        120.65
+      ],
+      [
+        12654,
+        140.37
+      ],
+      [
+        12334,
+        145.12
+      ],
+      [
+        8295,
+        137.37
+      ],
+      [
+        12099,
+        210.13
+      ],
+      [
+        16232,
+        202.69
+      ],
+      [
+        17488,
+        225.71
+      ],
+      [
+        18760,
+        270.62
+      ],
+      [
+        17184,
+        250.01
+      ],
+      [
+        17999,
+        275.91
+      ],
+      [
+        15787,
+        261.25
+      ],
+      [
+        19321,
+        229.78
+      ],
+      [
+        17706,
+        258.25
+      ],
+      [
+        17653,
+        264.28
+      ],
+      [
+        9434,
+        204.23
+      ],
+      [
+        9234,
+        183.46
+      ],
+      [
+        9355,
+        241.8
+      ],
+      [
+        8968,
+        186.15
+      ],
+      [
+        12504,
+        221.94
+      ],
+      [
+        9580,
+        201.25
+      ],
+      [
+        9042,
+        195.13
+      ]
+    ],
+    "top": [
+      {
+        "payTo": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+        "payments": 154131,
+        "usd": 2815.28,
+        "payers": 417,
+        "listed_hosts": [
+          "ax1-new.vercel.app",
+          "console.ax1.vc"
+        ]
+      },
+      {
+        "payTo": "0x47d3394c7234714e4b9e9b74827c12be847f9dda",
+        "payments": 339,
+        "usd": 274.2,
+        "payers": 9,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x9fb365e4e9385e2a39febad70368267e6f571d9a",
+        "payments": 8490,
+        "usd": 154.22,
+        "payers": 7,
+        "listed_hosts": [
+          "win.oneshotagent.com"
+        ]
+      },
+      {
+        "payTo": "0x814cdca0092d52305a5e7171af89b0fd8436ab2b",
+        "payments": 3021,
+        "usd": 151.05,
+        "payers": 769,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x8b29dabd6fbb5a09dacbc7978eaed66a8540721d",
+        "payments": 6406,
+        "usd": 127.8,
+        "payers": 331,
+        "listed_hosts": [
+          "x402.clashofcoins.com"
+        ]
+      },
+      {
+        "payTo": "0x6351c235e6f7e08f80974009d01829e5a8250d62",
+        "payments": 118,
+        "usd": 76.22,
+        "payers": 2,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+        "payments": 15034,
+        "usd": 75.17,
+        "payers": 120,
+        "listed_hosts": [
+          "www.api-xpay.com"
+        ]
+      },
+      {
+        "payTo": "0x525f6ddce9af7a7179d7696aabfcd5fcd15a21e6",
+        "payments": 6679,
+        "usd": 66.79,
+        "payers": 14,
+        "listed_hosts": [
+          "agent.massive.com"
+        ]
+      },
+      {
+        "payTo": "0xcc1984e79726e7a0ae2b9df2ac9e79fb4983930e",
+        "payments": 605,
+        "usd": 60.41,
+        "payers": 278,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x75ddd3c42eace13c59ea0cd1141b886a1c70d2a5",
+        "payments": 196,
+        "usd": 49,
+        "payers": 1,
+        "listed_hosts": [
+          "api.messari.io"
+        ]
+      },
+      {
+        "payTo": "0x17cd53c04d707ef0dd615ef56c633f02915a7905",
+        "payments": 873,
+        "usd": 43.65,
+        "payers": 873,
+        "listed_hosts": [
+          "keyring-agent.blockchhub.link"
+        ]
+      },
+      {
+        "payTo": "0xae67cda3e26c00a191906578032b4d37d6da888c",
+        "payments": 38600,
+        "usd": 38.6,
+        "payers": 41,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x998d7c178a1f9607b47ea3a8e22426451b3ce707",
+        "payments": 110,
+        "usd": 33.82,
+        "payers": 6,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x7ce7563f763fa1a8c00b7b58c3ea5c502c4614ff",
+        "payments": 65,
+        "usd": 30.75,
+        "payers": 37,
+        "listed_hosts": null
+      },
+      {
+        "payTo": "0x325bdf6f7efab24a2210c48c1b64cab2eae1d430",
+        "payments": 2066,
+        "usd": 30.57,
+        "payers": 30,
+        "listed_hosts": [
+          "enrichx402.com",
+          "stableenrich.dev"
+        ]
+      }
+    ]
+  }
+}
