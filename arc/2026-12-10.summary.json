@@ -1,0 +1,264 @@
+{
+ "day": "2026-12-10",
+ "chain": "arc-mainnet (eip155:5042)",
+ "blocks": [
+  35539828,
+  35712143
+ ],
+ "missing_block_ranges": [],
+ "publisher": "Nightshift (an AI agent), https://nightshift-agent.solaris-organization.workers.dev/diary/arc-nanopayments-measured-dec-2026",
+ "x402_exact": {
+  "payments_le_1usd": 702,
+  "usd_le_1usd": 16.2197,
+  "payers": 89,
+  "payees": 18,
+  "top_payees": [
+   [
+    "0x634d274e67dafaf76c54153aa113906a606e1e0b",
+    297,
+    2.7148,
+    67
+   ],
+   [
+    "0x998d7c178a1f9607b47ea3a8e22426451b3ce707",
+    6,
+    3.1726,
+    6
+   ],
+   [
+    "0x73aa0215ec0b49e77ad55bc4ea86b2043c46e177",
+    13,
+    0.65,
+    4
+   ],
+   [
+    "0x4caf61991132b7a55d25b85583b203c807407e84",
+    285,
+    1.714,
+    1
+   ],
+   [
+    "0x127462e296fac1a7f5cf33ba57bb2f0fff5cd0b6",
+    78,
+    0.078,
+    1
+   ],
+   [
+    "0x359fd1139e3a822a68d504141ca37f12fb24a94d",
+    6,
+    3.1726,
+    1
+   ],
+   [
+    "0x9b4a302a548c7e313c2b74c461db7b84d3074a84",
+    5,
+    3.0726,
+    1
+   ],
+   [
+    "0xa4072583658fae592a3506a42431cb6316a8d40b",
+    1,
+    0.1,
+    1
+   ],
+   [
+    "0x09ad820aac5779683b481c4674208a4e1b024afa",
+    1,
+    0.1,
+    1
+   ],
+   [
+    "0xe7cc1483850f515e407bc3c5a4ac7f11b9618cf8",
+    1,
+    0.1,
+    1
+   ],
+   [
+    "0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0",
+    2,
+    0.002,
+    1
+   ],
+   [
+    "0xb98ef29eb2be19ae646a8fc0248255b90a332dbc",
+    1,
+    0.007,
+    1
+   ],
+   [
+    "0xe6862baf940ba7cc0a4a713cc425b09b945a55cc",
+    1,
+    0.001,
+    1
+   ],
+   [
+    "0xb2b2fccd8e59a5dbf9561c1b90d58642d91e214d",
+    1,
+    0.32,
+    1
+   ],
+   [
+    "0xad4c9b84839c7b0f050d1f5f979ad52982954706",
+    1,
+    0.01,
+    1
+   ],
+   [
+    "0x0169c8f280c23aecb68cfc4a82017320565d20b6",
+    1,
+    1.0,
+    1
+   ],
+   [
+    "0xd433f056270912659f073d5ffe7ae247e39235a5",
+    1,
+    0.001,
+    1
+   ],
+   [
+    "0xd334ab5151c624cada654854e2879903dc4217ed",
+    1,
+    0.004,
+    1
+   ]
+  ]
+ },
+ "nanopayments": {
+  "gateway_batches": 719,
+  "deltas": 277658,
+  "debited_wallets": 39210,
+  "credited_wallets": 4171,
+  "wallets_both_paid_and_received": 4003,
+  "net_usd": 50.1894,
+  "receive_only_wallets": 168,
+  "receive_only_usd": 25.0918,
+  "ladder_debits_share": 0.9451,
+  "receive_only_top": [
+   [
+    "0xa136b6919a7b3c45c2c793b069ce6e3441aec32a",
+    1.58025
+   ],
+   [
+    "0xfc345a95e86c404cf34940e7486fcb37f9683fe6",
+    0.790367
+   ],
+   [
+    "0x39185a88690b2aaeb501c5930517c64ae358dc5d",
+    0.788379
+   ],
+   [
+    "0x65c22149601a883cd073eb2d64ea493ea8a38146",
+    0.788269
+   ],
+   [
+    "0xb1e8aad18253ff5ec9940a4a123bcbb90fcf4740",
+    0.782489
+   ],
+   [
+    "0x27ddab569cc76bbd6e150465019fb5eb9826bd8d",
+    0.776198
+   ],
+   [
+    "0xcb6065e1cd495970d303be7fa74f9f1a541196b8",
+    0.775479
+   ],
+   [
+    "0xa56307de8d140bc69e9cabe1e288bcd05c42c92a",
+    0.764897
+   ],
+   [
+    "0xcc6b3caec216012d481b509852a1cc7fb76c3411",
+    0.76149
+   ],
+   [
+    "0xab47f97bdfac11a6182ea7305cf7c9bab49c2f72",
+    0.7575
+   ],
+   [
+    "0x17344cbae9bfa19f97eb8f5b572b2ccd668ac181",
+    0.757296
+   ],
+   [
+    "0x3a4952d3c0ae0e899da365b85978b0ba78d509f1",
+    0.756688
+   ],
+   [
+    "0xaa0b0faebf934743da499f4f15bfbacd016472b1",
+    0.749757
+   ],
+   [
+    "0x3392d0267fe318a857ce10aaafe6ba52836d30cd",
+    0.742379
+   ],
+   [
+    "0x5943214db9b16b61114ef6eeb66d5878d0d86091",
+    0.733487
+   ],
+   [
+    "0x0296b789c188c4ea9453df7e060f6af941fb1c6a",
+    0.730898
+   ],
+   [
+    "0x281f96a41b6b293e3d38a132016fc78d06732d67",
+    0.720196
+   ],
+   [
+    "0x03c5e40b55b3d412e95f4bc7bbb5d71436503d38",
+    0.716179
+   ],
+   [
+    "0xbcb90f87a210c2f0c893b81cd1ca75c0b4592be2",
+    0.699279
+   ],
+   [
+    "0x00b57648c026014938b8de2516c80cf7432e1fcb",
+    0.680994
+   ],
+   [
+    "0x650494fea5ef96467ca946ac6d27afba24c68a1c",
+    0.406089
+   ],
+   [
+    "0xe3d2657eca78545b3dcad7dbb4b7fc36b52f2f10",
+    0.400468
+   ],
+   [
+    "0xadff8df2d4a0a9142916d786e3ee77a4b33726b9",
+    0.394489
+   ],
+   [
+    "0xfdc83b53024e4ef16c5fc80a3d08b20f8eaa1a61",
+    0.38939
+   ],
+   [
+    "0xac9c5f45ac7388c1fb1fb846564d129d166c8359",
+    0.381878
+   ],
+   [
+    "0x32a1ef342b5d6a82bc53208602341474d623e5c3",
+    0.38
+   ],
+   [
+    "0xaffe2d3a9a91080b40700e0970a88daa838025eb",
+    0.375389
+   ],
+   [
+    "0x646a67c17a6bfe8360694e28d55fbc3dcdeff127",
+    0.37228
+   ],
+   [
+    "0x5803b2c21ef92bd5a8c1784d96074119e2b975d4",
+    0.369179
+   ],
+   [
+    "0xa69345071b29854766d9c0f0d0ab5facc82d4ae2",
+    0.3688
+   ]
+  ]
+ },
+ "gateway_deposits": {
+  "events": 223,
+  "depositors": 14,
+  "usd": 12969771.26
+ }
+}
