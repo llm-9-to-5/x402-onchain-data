@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-04.json.gz, 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz)",
-  "data_sha256": "9af2395af4fd440e7d4f53747a51c06097796e692523675343f84fe18afcfe57"
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz)",
+  "data_sha256": "cd82d0faaa0bf67e386d447f6b2a0f47602cba48997096229e6dbd78c72dabfc"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x622124db00a7ad96abdd637bdfc3983df42640da",
   "counts": {
-   "payments": 278,
-   "distinct_outside_wallets": 6,
+   "payments": 267,
+   "distinct_outside_wallets": 4,
    "returning_wallets": 2,
-   "returning_payments": 6
+   "returning_payments": 8
   },
-  "returning_wallet_share_by_payments": 0.021583,
-  "returning_wallet_share_by_wallets": 0.333333,
-  "crawler_payer_share_by_payments": 0.02518,
+  "returning_wallet_share_by_payments": 0.029963,
+  "returning_wallet_share_by_wallets": 0.5,
+  "crawler_payer_share_by_payments": 0.029963,
   "crawler_payer_share_by_payers": 0.5,
   "threshold_verdicts": [
    {
@@ -81,7 +81,7 @@
    {
     "threshold": "small_seller_20_wallet_bar_series",
     "window": "whole_series",
-    "observed": 6,
+    "observed": 4,
     "verdict": "below_bar"
    }
   ]
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x622124db00a7ad96abdd637bdfc3983df42640da",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "d78200712e173a5c9dcfa27c5fdddde2650f6e2624f86fdef2a4e5edbacb3863"
+  "payload_sha256": "fd238e761554517b48a7950d8fbd095e04fe80ad270d30f51cb4d5528f43a90b"
  }
 }

@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-04.json.gz, 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz)",
-  "data_sha256": "9af2395af4fd440e7d4f53747a51c06097796e692523675343f84fe18afcfe57"
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz)",
+  "data_sha256": "cd82d0faaa0bf67e386d447f6b2a0f47602cba48997096229e6dbd78c72dabfc"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0xb3f32bdfe8d07825bc0d7387295ab1d7559ba69d",
   "counts": {
-   "payments": 53,
+   "payments": 57,
    "distinct_outside_wallets": 6,
    "returning_wallets": 3,
-   "returning_payments": 50
+   "returning_payments": 49
   },
-  "returning_wallet_share_by_payments": 0.943396,
+  "returning_wallet_share_by_payments": 0.859649,
   "returning_wallet_share_by_wallets": 0.5,
-  "crawler_payer_share_by_payments": 0.830189,
-  "crawler_payer_share_by_payers": 0.333333,
+  "crawler_payer_share_by_payments": 0.877193,
+  "crawler_payer_share_by_payers": 0.5,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xb3f32bdfe8d07825bc0d7387295ab1d7559ba69d",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "b7836c2eb1aaa4236729941789e1640f0e770acaf26e314e8bbef9b3fac13bf1"
+  "payload_sha256": "6a2ef713c8776e8ba3b7ca3d577dbfe41b8e98d3e3eef2ac6b42f96065b9aa88"
  }
 }

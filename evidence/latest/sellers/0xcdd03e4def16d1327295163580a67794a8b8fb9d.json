@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-04.json.gz, 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz)",
-  "data_sha256": "9af2395af4fd440e7d4f53747a51c06097796e692523675343f84fe18afcfe57"
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz)",
+  "data_sha256": "cd82d0faaa0bf67e386d447f6b2a0f47602cba48997096229e6dbd78c72dabfc"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
   "counts": {
-   "payments": 184,
+   "payments": 201,
    "distinct_outside_wallets": 7,
    "returning_wallets": 2,
-   "returning_payments": 176
+   "returning_payments": 193
   },
-  "returning_wallet_share_by_payments": 0.956522,
+  "returning_wallet_share_by_payments": 0.960199,
   "returning_wallet_share_by_wallets": 0.285714,
-  "crawler_payer_share_by_payments": 0.168478,
-  "crawler_payer_share_by_payers": 0.285714,
+  "crawler_payer_share_by_payments": 0.248756,
+  "crawler_payer_share_by_payers": 0.428571,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xcdd03e4def16d1327295163580a67794a8b8fb9d",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "773761dc11889e13c46ca9cdfa9b1dbebac37c2b8d55eab2d22d31a146185d3f"
+  "payload_sha256": "1258a35f5e0cf37fa73f44871375bc219fc50a8df9950e03d65bc9d2a05fad0b"
  }
 }
