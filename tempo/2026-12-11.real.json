@@ -1,0 +1,99 @@
+{
+ "day": "2026-12-11",
+ "chain": "tempo",
+ "blocks": [
+  53237500,
+  53398567
+ ],
+ "total": 167.53,
+ "crawler_probes": 24.2,
+ "small_sellers": 64.82,
+ "round_trip_loops": 63.62,
+ "closed_fleets": 7.23,
+ "one_pay_per_wallet": 0.55,
+ "real": 7.11,
+ "payers": 2364,
+ "real_sellers": 4,
+ "real_wallets": 121,
+ "all_mpp_usd": 215.4,
+ "non_mpp_memo_transfers": 3641,
+ "top_real": [
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 4.16,
+   "wallets": 93,
+   "returning": 0.34,
+   "exclusive": 0.14,
+   "servers": [
+    "perplexity.mpp.paywithlocus.com",
+    "apollo.mpp.paywithlocus.com",
+    "alphavantage.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+   "usd": 2.62,
+   "wallets": 20,
+   "returning": 0.3,
+   "exclusive": 0.3,
+   "servers": [
+    "serper.mpp.tempo.xyz",
+    "goflightlabs.mpp.tempo.xyz",
+    "elevenlabs.mpp.tempo.xyz"
+   ]
+  },
+  {
+   "payTo": "0x440b9265f96f5f81c1ef765016c430f752289559",
+   "usd": 0.3,
+   "wallets": 30,
+   "returning": 0.27,
+   "exclusive": 0.0,
+   "servers": [
+    "0xeccc0b025c19d40e6093"
+   ]
+  },
+  {
+   "payTo": "0x4bafaae3442454bce41b51877017170d2d461ebe",
+   "usd": 0.03,
+   "wallets": 33,
+   "returning": 0.0,
+   "exclusive": 0.52,
+   "servers": [
+    "funding-rates.data-mpp.cloud"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 1311,
+  "usd": 51.34,
+  "payers": 22,
+  "top": [
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 38.04
+   },
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 13.09
+   },
+   {
+    "payTo": "0x518bf15af45668cdee47859c0549e2e569a662ab",
+    "name": "",
+    "usd": 0.13
+   },
+   {
+    "payTo": "0xf6e3166bf52751813215a0e2bf2f96b6f7ddc228",
+    "name": "",
+    "usd": 0.06
+   },
+   {
+    "payTo": "0x83353009d086cf7ce9bafb440dae6a421cf380ba",
+    "name": "",
+    "usd": 0.02
+   }
+  ]
+ }
+}
