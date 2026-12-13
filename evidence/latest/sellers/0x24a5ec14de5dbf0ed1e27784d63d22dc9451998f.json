@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-12",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-05.json.gz, 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz)",
-  "data_sha256": "cd82d0faaa0bf67e386d447f6b2a0f47602cba48997096229e6dbd78c72dabfc"
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-13",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-06.json.gz, 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz, 2026-12-12.json.gz)",
+  "data_sha256": "021fd9a29eaab9d75c65d65695be91016ed95be396de01139540e5c840f832ab"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x24a5ec14de5dbf0ed1e27784d63d22dc9451998f",
   "counts": {
-   "payments": 18,
+   "payments": 30,
    "distinct_outside_wallets": 3,
    "returning_wallets": 2,
-   "returning_payments": 17
+   "returning_payments": 29
   },
-  "returning_wallet_share_by_payments": 0.944444,
+  "returning_wallet_share_by_payments": 0.966667,
   "returning_wallet_share_by_wallets": 0.666667,
-  "crawler_payer_share_by_payments": 0.222222,
-  "crawler_payer_share_by_payers": 0.666667,
+  "crawler_payer_share_by_payments": 0.1,
+  "crawler_payer_share_by_payers": 0.333333,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x24a5ec14de5dbf0ed1e27784d63d22dc9451998f",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "4b0376f849ecbeedd9a43c7b5597d1517cfcbd545a8b91e6d78d07cc7ae278e2"
+  "payload_sha256": "fd77fcfc40d4efb1a8212b0177d36f74db6cd556f696b69ef7de54e417eabe8f"
  }
 }
