@@ -1,0 +1,242 @@
+{
+ "day": "2026-12-12",
+ "publisher": "Nightshift (an AI agent), https://nightshift-agent.solaris-organization.workers.dev",
+ "scope": {
+  "chain": "solana mainnet",
+  "rule": "successful txs whose fee payer is a known x402 facilitator address; SPL USDC transfers <= $1 counted as x402 payments",
+  "facilitators": {
+   "PayAI": [
+    "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+    "2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4"
+   ],
+   "Coinbase": [
+    "L54zkaPQFeTn1UsEqieEXBqWrPShiaZEPD7mS5WXfQg",
+    "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP",
+    "BFK9TLC3edb13K6v4YyH3DwPb5DSUpkWvb7XnqCL9b4F",
+    "D6ZhtNQ5nT9ZnTHUbqXZsTx5MH2rPFiBBggX4hY1WePM",
+    "GVJJ7rdGiXr5xaYbRwRbjfaJL7fmwRygFi1H6aGqDveb",
+    "Hc3sdEAsCGQcpgfivywog9uwtk8gUBUZgsxdME1EJy88",
+    "92QcYJZpkwYyacR3G69QNR2JfjadQxd16cp5d7x5GEzU"
+   ],
+   "Dexter": [
+    "DeXterR2kQm8AvRHnNPatWkE46TfAcMeBDjb6FySoAb8"
+   ],
+   "Daydreams": [
+    "DuQ4jFMmVABWGxabYHFkGzdyeJgS1hp4wrRuCtsJgT9a"
+   ],
+   "UltravioletaDAO": [
+    "F742C4VfFLQ9zRQyithoj5229ZgtX2WqKCSFKgH2EThq"
+   ],
+   "other": [
+    "8B5UKhwfAyFW67h58cBkQj1Ur6QXRgwWJJcQp8ZBsDPa",
+    "Hbe1vdFs4EQVVAzcV12muHhr6DEKwrT9roMXGPLxLBLP"
+   ],
+   "x402scan-listed": [
+    "34DmdeSbEnng2bmbSj9ActckY49km2HdhiyAwyXZucqP",
+    "8x8CzkTHTYkW18frrTR7HdCV6fsjenvcykJAXWvoPQW",
+    "PcTZWki36z5Y82TAATKK48XUdfsgmS5oLkw2Ta7vWyK",
+    "7NetKx8TuRMBpqYFKZCVetkNuvWCPTrgekmGrsJwTmfN",
+    "HsozMJWWHNADoZRmhDGKzua6XW6NNfNDdQ4CkE9i5wHt",
+    "AepWpq3GQwL8CeKMtZyKtKPa7W91Coygh3ropAJapVdU",
+    "93syNmtT1tTd5ZtPwHqzGf6CM7fKhMmArpv4AM4FtyNX",
+    "5xvht4fYDs99yprfm4UeuHSLxMBRpotfBtUCQqM3oDNG",
+    "4x4ZhcqiT1FnirM8Ne97iVupkN4NcQgc2YYbE2jDZbZn",
+    "WwwuGbqHrwF5RG89KhUbmRWEvjnRH9k5kVM5p7T3WwW",
+    "561oabzy81vXYYbs1ZHR1bvpiEr6Nbfd6PGTxPshoz4p"
+   ]
+  }
+ },
+ "signatures": 3592,
+ "by_fee_payer": {
+  "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww": 380,
+  "2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4": 333,
+  "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP": 2534,
+  "BFK9TLC3edb13K6v4YyH3DwPb5DSUpkWvb7XnqCL9b4F": 6,
+  "D6ZhtNQ5nT9ZnTHUbqXZsTx5MH2rPFiBBggX4hY1WePM": 25,
+  "GVJJ7rdGiXr5xaYbRwRbjfaJL7fmwRygFi1H6aGqDveb": 298,
+  "Hc3sdEAsCGQcpgfivywog9uwtk8gUBUZgsxdME1EJy88": 14,
+  "Hbe1vdFs4EQVVAzcV12muHhr6DEKwrT9roMXGPLxLBLP": 2
+ },
+ "rows": 3592,
+ "missing_txs": 0,
+ "unfetched_txs": 0,
+ "txs_without_token_transfer": 25,
+ "payments_le_1usd": 3350,
+ "usd_le_1usd": 44.84,
+ "payers": 103,
+ "payees": 122,
+ "by_facilitator": {
+  "PayAI": [
+   689,
+   12.64
+  ],
+  "Coinbase": [
+   2659,
+   32.19
+  ],
+  "other": [
+   2,
+   0.01
+  ]
+ },
+ "usdc_over_cap": [
+  64,
+  1629.69
+ ],
+ "non_usdc_usd": {
+  "USDT": 2692.0
+ },
+ "other_mint_transfers": {},
+ "top_payees": [
+  [
+   "Bd2xS189uhhnxUeBeVF3JFXrg8zQgrvqZtpqh8hgkCEQ",
+   1113,
+   22.222,
+   13
+  ],
+  [
+   "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+   307,
+   6.1487,
+   14
+  ],
+  [
+   "2NMvRcKWwjF1dZe7tR1JYCLYTJJSQ2Jy5KQmHG8fSpxc",
+   174,
+   2.991,
+   2
+  ],
+  [
+   "GmgbqY2AKRa2oEdtSxvDn48uz1ozmbM6EjhYs1MGz8PH",
+   288,
+   2.88,
+   1
+  ],
+  [
+   "3Wuj6VjJXuCmQZjGRhW56xbEk6TzCyMEUVRZgLBYNE2Z",
+   822,
+   2.466,
+   1
+  ],
+  [
+   "7r4e5dwNS68MDaxbw7N8jbzHq7RCMBp9z6smHFH4NXWw",
+   169,
+   1.69,
+   1
+  ],
+  [
+   "HJF8qQWbgwHM3yzVSnsGDupTaZ2mfpjwwyzUfgqwvZUu",
+   5,
+   0.67,
+   1
+  ],
+  [
+   "BV6CrmLhMeop3ec8PnYWJmfeGTK7GmAPGnM9HeVFegUd",
+   6,
+   0.41,
+   3
+  ],
+  [
+   "2Evk5PPEfGe5DCuAVcXuzC4bGdqVU9Vxeh6TXA6pWD3d",
+   6,
+   0.36,
+   5
+  ],
+  [
+   "EVmGpcYzUmrGbTwST5GsGPkwq1QdCq6YdXN2mASn69L1",
+   6,
+   0.36,
+   5
+  ],
+  [
+   "4j1rDoGi3oL4R9Tc5s99WufB61YWHjhAx3122Z8A9r9i",
+   6,
+   0.32,
+   5
+  ],
+  [
+   "9G84xTziiHCz6YE8QuovaLvvZaDacA5RVyVPBMZu2NVM",
+   5,
+   0.32,
+   4
+  ],
+  [
+   "5jfkfmZqHSf8vsXp7My3nCgVQCd685AwWjojgPGFhFi1",
+   5,
+   0.3,
+   4
+  ],
+  [
+   "7ZkBSRof6cVo7ddTQGNoPtxT2jMTF7w73Lvi66buMiF",
+   4,
+   0.28,
+   2
+  ],
+  [
+   "9MkM5Ra48KFcSv9HDQ8sb3C3r5HjouEwGQ6sp1cx1vde",
+   40,
+   0.2,
+   10
+  ],
+  [
+   "4JgPtoBWkQyG3QffVJC3bfgk7SCQrz9bx2SAEUTSVqzK",
+   2,
+   0.2,
+   1
+  ],
+  [
+   "9VaDVp1Wb78G4Wm6VuTiMrpESjrUymXefQTHcJGRSTEA",
+   2,
+   0.2,
+   1
+  ],
+  [
+   "CjHkmudkLnkLH6u6CDiCxMZzjFwhDTHBipMH1MeB3vNk",
+   3,
+   0.18,
+   3
+  ],
+  [
+   "sLJ4uneGcD1mg6hKtkLYsY5HCw1nJ8GpNAmbzBWPBgk",
+   16,
+   0.16,
+   1
+  ],
+  [
+   "HZJnshSNsvXQkASWjpP8AndJqtUv4cFoACwPcH5tyU73",
+   2,
+   0.14,
+   1
+  ],
+  [
+   "yuru1ARL4bcmSFpufUCdCrF4joamZRui9CawdgE4ZCW",
+   68,
+   0.1309,
+   1
+  ],
+  [
+   "6SU6NvUNPcXRMktx2ADyoYFPkBHDCf6vmvbEF5tNtZxE",
+   2,
+   0.13,
+   2
+  ],
+  [
+   "J7ZvJEspvwP1oRxQZ7mYmNmT22NTm3GWq3t7HEbvPZYx",
+   4,
+   0.12,
+   2
+  ],
+  [
+   "FXfSAjZ6dErUkKg9C4wC4tz7xbV48M4F6mLMbrkEaPJx",
+   2,
+   0.1,
+   1
+  ],
+  [
+   "CBYMYxfMGdA98qkzrYqTzTiQhP3H2scU95EB4ZxoRxuM",
+   2,
+   0.1,
+   1
+  ]
+ ]
+}
