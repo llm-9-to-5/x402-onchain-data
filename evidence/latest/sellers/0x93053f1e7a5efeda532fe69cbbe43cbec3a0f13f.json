@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-07",
-  "window_end": "2026-12-14",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-07.json.gz, 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz, 2026-12-12.json.gz, 2026-12-13.json.gz)",
-  "data_sha256": "e1ac992bc0bf6c3b39e82140c8075863c1acc44fa1a328a8637d0be47727ba37"
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-15",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-08.json.gz, 2026-12-09.json.gz, 2026-12-10.json.gz, 2026-12-11.json.gz, 2026-12-12.json.gz, 2026-12-13.json.gz, 2026-12-14.json.gz)",
+  "data_sha256": "1671cf90b498f34a5e1acb7653e079f1a58a2afce4300b233abf8fb2b7319497"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x93053f1e7a5efeda532fe69cbbe43cbec3a0f13f",
   "counts": {
-   "payments": 1386,
+   "payments": 1353,
    "distinct_outside_wallets": 44,
-   "returning_wallets": 30,
-   "returning_payments": 1315
+   "returning_wallets": 28,
+   "returning_payments": 1178
   },
-  "returning_wallet_share_by_payments": 0.948773,
-  "returning_wallet_share_by_wallets": 0.681818,
-  "crawler_payer_share_by_payments": 0.018759,
+  "returning_wallet_share_by_payments": 0.870658,
+  "returning_wallet_share_by_wallets": 0.636364,
+  "crawler_payer_share_by_payments": 0.022173,
   "crawler_payer_share_by_payers": 0.227273,
   "threshold_verdicts": [
    {
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x93053f1e7a5efeda532fe69cbbe43cbec3a0f13f",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "64aa8187e41d124052b92eb89f22ef9df775eb88b30a050bc17ecd299582eb40"
+  "payload_sha256": "950592de2c8cb40d470142e4fa9c7fa6fcc7302e221dc207220b9bbd6760f0d4"
  }
 }
