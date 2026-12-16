@@ -1,0 +1,97 @@
+{
+ "day": "2026-12-15",
+ "chain": "tempo",
+ "blocks": [
+  53881893,
+  54042931
+ ],
+ "total": 255.49,
+ "crawler_probes": 33.19,
+ "small_sellers": 37.62,
+ "round_trip_loops": 62.22,
+ "closed_fleets": 7.08,
+ "one_pay_per_wallet": 0.55,
+ "real": 114.82,
+ "payers": 2455,
+ "real_sellers": 4,
+ "real_wallets": 237,
+ "all_mpp_usd": 376.12,
+ "non_mpp_memo_transfers": 3611,
+ "top_real": [
+  {
+   "payTo": "0x5b88d7e098ba7949bf825d56025a9c7cb40bb57c",
+   "usd": 108.46,
+   "wallets": 21,
+   "returning": 0.14,
+   "exclusive": 0.9,
+   "servers": [
+    "0x83a8a0213f44e8352fbc"
+   ]
+  },
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 6.01,
+   "wallets": 184,
+   "returning": 0.73,
+   "exclusive": 0.72,
+   "servers": [
+    "apollo.mpp.paywithlocus.com",
+    "openweather.mpp.paywithlocus.com",
+    "coingecko.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0x440b9265f96f5f81c1ef765016c430f752289559",
+   "usd": 0.33,
+   "wallets": 33,
+   "returning": 0.55,
+   "exclusive": 0.0,
+   "servers": [
+    "0xeccc0b025c19d40e6093"
+   ]
+  },
+  {
+   "payTo": "0x4bafaae3442454bce41b51877017170d2d461ebe",
+   "usd": 0.03,
+   "wallets": 28,
+   "returning": 0.0,
+   "exclusive": 0.68,
+   "servers": [
+    "funding-rates.data-mpp.cloud"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 1254,
+  "usd": 116.63,
+  "payers": 29,
+  "top": [
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 83.66
+   },
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 30.75
+   },
+   {
+    "payTo": "0xd2a952059ba8ce5da7405d0d21b105fcf34b78df",
+    "name": "",
+    "usd": 1.12
+   },
+   {
+    "payTo": "0x813a82623486ab68324134afe22372a8958dd076",
+    "name": "",
+    "usd": 0.95
+   },
+   {
+    "payTo": "0x518bf15af45668cdee47859c0549e2e569a662ab",
+    "name": "",
+    "usd": 0.14
+   }
+  ]
+ }
+}
