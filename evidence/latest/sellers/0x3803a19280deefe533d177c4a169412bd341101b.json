@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-18",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-11.json.gz, 2026-12-12.json.gz, 2026-12-13.json.gz, 2026-12-14.json.gz, 2026-12-15.json.gz, 2026-12-16.json.gz, 2026-12-17.json.gz)",
-  "data_sha256": "17a8a467d8e9bea2a909f7de176f6bccd1fbe6bcdcd7a15ea8b524cdb55654fd"
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-19",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-12.json.gz, 2026-12-13.json.gz, 2026-12-14.json.gz, 2026-12-15.json.gz, 2026-12-16.json.gz, 2026-12-17.json.gz, 2026-12-18.json.gz)",
+  "data_sha256": "9d610fdcc2f0a4337831ab8ad9198c5852c746bcc876aadc6caeccc60c1f9429"
  },
  "method": {
   "thresholds": [
@@ -63,13 +63,13 @@
   "counts": {
    "payments": 267,
    "distinct_outside_wallets": 22,
-   "returning_wallets": 3,
-   "returning_payments": 74
+   "returning_wallets": 2,
+   "returning_payments": 72
   },
-  "returning_wallet_share_by_payments": 0.277154,
-  "returning_wallet_share_by_wallets": 0.136364,
-  "crawler_payer_share_by_payments": 0.247191,
-  "crawler_payer_share_by_payers": 0.227273,
+  "returning_wallet_share_by_payments": 0.269663,
+  "returning_wallet_share_by_wallets": 0.090909,
+  "crawler_payer_share_by_payments": 0.2397,
+  "crawler_payer_share_by_payers": 0.181818,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x3803a19280deefe533d177c4a169412bd341101b",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "630fd48b42afcd0a53ef601014288f0614db5248ada786db2bfe4884498da6fd"
+  "payload_sha256": "3468fc0ff91e7fe92bca462dd7fc61a34c8a7a1ffe41814d6044cea2c8fa19a4"
  }
 }
