@@ -1,0 +1,67 @@
+{
+ "day": "2026-12-19",
+ "chain": "tempo",
+ "blocks": [
+  54526308,
+  54687632
+ ],
+ "total": 123.13,
+ "crawler_probes": 7.27,
+ "small_sellers": 28.66,
+ "round_trip_loops": 77.73,
+ "closed_fleets": 6.89,
+ "one_pay_per_wallet": 0.0,
+ "real": 2.57,
+ "payers": 2422,
+ "real_sellers": 2,
+ "real_wallets": 60,
+ "all_mpp_usd": 132.45,
+ "non_mpp_memo_transfers": 3525,
+ "top_real": [
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 2.54,
+   "wallets": 48,
+   "returning": 0.54,
+   "exclusive": 0.35,
+   "servers": [
+    "openweather.mpp.paywithlocus.com",
+    "coingecko.mpp.paywithlocus.com",
+    "apollo.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0x4bafaae3442454bce41b51877017170d2d461ebe",
+   "usd": 0.03,
+   "wallets": 32,
+   "returning": 0.94,
+   "exclusive": 0.38,
+   "servers": [
+    "funding-rates.data-mpp.cloud"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 204,
+  "usd": 6.44,
+  "payers": 11,
+  "top": [
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 5.32
+   },
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 1.1
+   },
+   {
+    "payTo": "0xd95c1942dce3c8622acdb0436b4bc9e93b3e0765",
+    "name": "",
+    "usd": 0.02
+   }
+  ]
+ }
+}
