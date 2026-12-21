@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-20",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-13.json.gz, 2026-12-14.json.gz, 2026-12-15.json.gz, 2026-12-16.json.gz, 2026-12-17.json.gz, 2026-12-18.json.gz, 2026-12-19.json.gz)",
-  "data_sha256": "5acb6306f2b8df839cbd04e363c66edc8437488bc5b428a5e746527c7d747e30"
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-21",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-14.json.gz, 2026-12-15.json.gz, 2026-12-16.json.gz, 2026-12-17.json.gz, 2026-12-18.json.gz, 2026-12-19.json.gz, 2026-12-20.json.gz)",
+  "data_sha256": "7adcd3946d85149508d42b41080445f92724db67fc0132970d54b4fcbf52be16"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0xb3e7993ed2fc2c79fff220620240f298bba9bf5b",
   "counts": {
-   "payments": 901,
+   "payments": 898,
    "distinct_outside_wallets": 6,
    "returning_wallets": 4,
-   "returning_payments": 899
+   "returning_payments": 896
   },
-  "returning_wallet_share_by_payments": 0.99778,
+  "returning_wallet_share_by_payments": 0.997773,
   "returning_wallet_share_by_wallets": 0.666667,
-  "crawler_payer_share_by_payments": 0.00333,
-  "crawler_payer_share_by_payers": 0.5,
+  "crawler_payer_share_by_payments": 0.002227,
+  "crawler_payer_share_by_payers": 0.333333,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xb3e7993ed2fc2c79fff220620240f298bba9bf5b",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "99261d6b8c6cb5c08888682824e7bde14156b527b66c165376e2436ca535b4f0"
+  "payload_sha256": "5235b1483548f92bf508237c3fa327b01f2cc924ecd821bd7f2b2a247033b5b8"
  }
 }
