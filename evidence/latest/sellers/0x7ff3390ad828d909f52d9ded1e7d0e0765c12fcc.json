@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-15",
-  "window_end": "2026-12-22",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-15.json.gz, 2026-12-16.json.gz, 2026-12-17.json.gz, 2026-12-18.json.gz, 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz)",
-  "data_sha256": "f3bacfae7842ecc145d0b36e1a8ef69d56cd1265002006fe9d02f99ff91215b8"
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-23",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-16.json.gz, 2026-12-17.json.gz, 2026-12-18.json.gz, 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz)",
+  "data_sha256": "9b8203de90ee1f23d9549f441614ab49eae078a7ce7d47badeec13f50377b0c3"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x7ff3390ad828d909f52d9ded1e7d0e0765c12fcc",
   "counts": {
-   "payments": 158,
-   "distinct_outside_wallets": 9,
-   "returning_wallets": 2,
-   "returning_payments": 111
+   "payments": 75,
+   "distinct_outside_wallets": 6,
+   "returning_wallets": 0,
+   "returning_payments": 0
   },
-  "returning_wallet_share_by_payments": 0.702532,
-  "returning_wallet_share_by_wallets": 0.222222,
-  "crawler_payer_share_by_payments": 0.278481,
+  "returning_wallet_share_by_payments": 0,
+  "returning_wallet_share_by_wallets": 0,
+  "crawler_payer_share_by_payments": 0.293333,
   "crawler_payer_share_by_payers": 0.666667,
   "threshold_verdicts": [
    {
@@ -81,7 +81,7 @@
    {
     "threshold": "small_seller_20_wallet_bar_series",
     "window": "whole_series",
-    "observed": 9,
+    "observed": 6,
     "verdict": "below_bar"
    }
   ]
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x7ff3390ad828d909f52d9ded1e7d0e0765c12fcc",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "74ea593af5e02ef21877deb1256ac8c21b4f5c246a4ddc4d0e7d5d570973c566"
+  "payload_sha256": "93f2777442468904fe01f9c88c2f5e8880dd4125a0ec5ef5be7751b027e8f6ca"
  }
 }
