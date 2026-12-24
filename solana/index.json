@@ -2468,6 +2468,92 @@
      2
     ]
    ]
+  },
+  {
+   "day": "2026-12-23",
+   "signatures": 2770,
+   "missing_txs": 0,
+   "payments": 2551,
+   "usd": 39.95,
+   "payers": 84,
+   "payees": 117,
+   "by_facilitator": {
+    "PayAI": [
+     1181,
+     19.86
+    ],
+    "Coinbase": [
+     1370,
+     20.09
+    ]
+   },
+   "real": 13.12,
+   "real_sellers": 1,
+   "small_sellers": 25.3,
+   "crawler_probes": 1.52,
+   "closed_fleets": 0,
+   "top_payees": [
+    [
+     "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+     720,
+     13.1247,
+     22
+    ],
+    [
+     "Bd2xS189uhhnxUeBeVF3JFXrg8zQgrvqZtpqh8hgkCEQ",
+     592,
+     11.802,
+     10
+    ],
+    [
+     "J7ZvJEspvwP1oRxQZ7mYmNmT22NTm3GWq3t7HEbvPZYx",
+     204,
+     3.12,
+     3
+    ],
+    [
+     "GmgbqY2AKRa2oEdtSxvDn48uz1ozmbM6EjhYs1MGz8PH",
+     289,
+     2.89,
+     1
+    ],
+    [
+     "7r4e5dwNS68MDaxbw7N8jbzHq7RCMBp9z6smHFH4NXWw",
+     170,
+     1.7,
+     1
+    ],
+    [
+     "HJF8qQWbgwHM3yzVSnsGDupTaZ2mfpjwwyzUfgqwvZUu",
+     7,
+     1.49,
+     2
+    ],
+    [
+     "7mf93kefgYCe1ZeajDhPcquo3uBAPLbkKSv2bQgoUV6B",
+     1,
+     1.0,
+     1
+    ],
+    [
+     "Ct6akJS62WGFtZ3vzqU9sLP2bW4qVhraDssqBtNhKKzW",
+     31,
+     0.62,
+     3
+    ],
+    [
+     "3Wuj6VjJXuCmQZjGRhW56xbEk6TzCyMEUVRZgLBYNE2Z",
+     159,
+     0.477,
+     2
+    ],
+    [
+     "CXSdm7NgrFXooHbvN6CdNgMvmqTkVLzu6JCVZR3J3Ygh",
+     7,
+     0.42,
+     1
+    ]
+   ]
   }
  ]
 }
