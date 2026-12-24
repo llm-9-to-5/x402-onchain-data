@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-23",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-16.json.gz, 2026-12-17.json.gz, 2026-12-18.json.gz, 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz)",
-  "data_sha256": "9b8203de90ee1f23d9549f441614ab49eae078a7ce7d47badeec13f50377b0c3"
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-24",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-17.json.gz, 2026-12-18.json.gz, 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz, 2026-12-23.json.gz)",
+  "data_sha256": "be83b08c94894008dff473c3ccd8a216e1a3ef21ce139183cad905042757fff3"
  },
  "method": {
   "thresholds": [
@@ -62,12 +62,12 @@
   "payTo": "0xb708af3bce13517357e498f8ffd277de93db9ef5",
   "counts": {
    "payments": 16,
-   "distinct_outside_wallets": 3,
+   "distinct_outside_wallets": 4,
    "returning_wallets": 3,
-   "returning_payments": 16
+   "returning_payments": 15
   },
-  "returning_wallet_share_by_payments": 1,
-  "returning_wallet_share_by_wallets": 1,
+  "returning_wallet_share_by_payments": 0.9375,
+  "returning_wallet_share_by_wallets": 0.75,
   "crawler_payer_share_by_payments": 0.8125,
   "crawler_payer_share_by_payers": 1,
   "threshold_verdicts": [
@@ -81,7 +81,7 @@
    {
     "threshold": "small_seller_20_wallet_bar_series",
     "window": "whole_series",
-    "observed": 3,
+    "observed": 4,
     "verdict": "below_bar"
    }
   ]
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xb708af3bce13517357e498f8ffd277de93db9ef5",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "bc43525392ae33f864d5a45c17b6d553c4eb4cffc4946e76f1cdc9cb35f5d03b"
+  "payload_sha256": "503371e21ab721e539942a0dee40be6302f94b28d2191e3b178fdb33075afa58"
  }
 }
