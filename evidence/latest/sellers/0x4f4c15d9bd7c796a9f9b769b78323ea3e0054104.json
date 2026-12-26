@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-18",
-  "window_end": "2026-12-25",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-18.json.gz, 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz, 2026-12-23.json.gz, 2026-12-24.json.gz)",
-  "data_sha256": "8dd2da8ff1b1863b273b71d57de6a861de8d7c5e43f0756bf3230e33067da706"
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-26",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz, 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz)",
+  "data_sha256": "7ee90e2c66b72233707dbcdef6c7090214a3613f8a64269daf3791cb13636382"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x4f4c15d9bd7c796a9f9b769b78323ea3e0054104",
   "counts": {
-   "payments": 97,
+   "payments": 106,
    "distinct_outside_wallets": 14,
    "returning_wallets": 2,
-   "returning_payments": 13
+   "returning_payments": 12
   },
-  "returning_wallet_share_by_payments": 0.134021,
+  "returning_wallet_share_by_payments": 0.113208,
   "returning_wallet_share_by_wallets": 0.142857,
-  "crawler_payer_share_by_payments": 0.185567,
-  "crawler_payer_share_by_payers": 0.428571,
+  "crawler_payer_share_by_payments": 0.141509,
+  "crawler_payer_share_by_payers": 0.357143,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x4f4c15d9bd7c796a9f9b769b78323ea3e0054104",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "ab1c8a165a1ecbb5013f2105b3f6977883592334176f6840a5096a555b413ecc"
+  "payload_sha256": "c3d447aacb24a6cc03c51542e443c2c4667287cc1ecb894f8035ca9f242a1f2c"
  }
 }
