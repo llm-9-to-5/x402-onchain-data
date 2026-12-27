@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-19",
-  "window_end": "2026-12-26",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-19.json.gz, 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz, 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz)",
-  "data_sha256": "7ee90e2c66b72233707dbcdef6c7090214a3613f8a64269daf3791cb13636382"
+  "window_start": "2026-12-20",
+  "window_end": "2026-12-27",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-20.json.gz, 2026-12-21.json.gz, 2026-12-22.json.gz, 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz)",
+  "data_sha256": "a7c6db8d8b1f58041d8766ba1088cb889db20ee51bc554b0a403af89aafbf125"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0x2228275be2b48d1e0162a8db43672fd2089ae24c",
   "counts": {
-   "payments": 236,
+   "payments": 230,
    "distinct_outside_wallets": 10,
-   "returning_wallets": 2,
-   "returning_payments": 221
+   "returning_wallets": 1,
+   "returning_payments": 214
   },
-  "returning_wallet_share_by_payments": 0.936441,
-  "returning_wallet_share_by_wallets": 0.2,
-  "crawler_payer_share_by_payments": 0.029661,
-  "crawler_payer_share_by_payers": 0.2,
+  "returning_wallet_share_by_payments": 0.930435,
+  "returning_wallet_share_by_wallets": 0.1,
+  "crawler_payer_share_by_payments": 0.004348,
+  "crawler_payer_share_by_payers": 0.1,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x2228275be2b48d1e0162a8db43672fd2089ae24c",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "f16e7a45ebe150cb389efb624de2152949eccb99be9cd7f2d008f95d9997d5f4"
+  "payload_sha256": "dabe208c8cd1511fa5e56a14d457a7e2c47e5c2c639ddeb195b8cb99f36e5cea"
  }
 }

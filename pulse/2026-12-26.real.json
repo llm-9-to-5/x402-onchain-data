@@ -1,0 +1,81 @@
+{
+ "day": "2026-12-26",
+ "total": 2395.67,
+ "ax1_contest": 302.22,
+ "ax1_partner_quests": 89.94,
+ "crawler_probes": 51.51,
+ "small_sellers": 1384.27,
+ "closed_fleets": 360.73,
+ "one_pay_per_wallet": 40.9,
+ "real": 166.1,
+ "real_sellers": 17,
+ "real_wallets": 818,
+ "real_share": 0.0693,
+ "top_real": [
+  [
+   "0x2c34eb776aa5ec50987a32774eb242a5bc20b357",
+   59.44,
+   28
+  ],
+  [
+   "0xfa3bcb795ae07d7b5a83156e7ad50ed3bb686c44",
+   29.9,
+   105
+  ],
+  [
+   "0xf732ea490c5766071785a2310523f7fa2cebb829",
+   19.36,
+   51
+  ],
+  [
+   "0x7447295ec1c9dac3f4725334cb50724dced941ba",
+   14.16,
+   25
+  ],
+  [
+   "0xffff0005d6d5f080aae2551d90a802f3af388eff",
+   11.95,
+   94
+  ],
+  [
+   "0x6b7b3cb62a2d7d232bf5e0d030676bfb4f9ba4e5",
+   10,
+   68
+  ],
+  [
+   "0xe9030014f5dae217d0a152f02a043567b16c1abf",
+   9.3,
+   45
+  ],
+  [
+   "0x29a57013bbf3fdbe2ccd6d3612fd45fd7ef27984",
+   4.06,
+   134
+  ],
+  [
+   "0xfa45c1c9e6e21bfc7fc6ca21efefae60627ce3d7",
+   3.3,
+   33
+  ],
+  [
+   "0x52e29e0d2aa49bfbfc548c0a9f2196f4aa51f3ea",
+   1.39,
+   32
+  ]
+ ],
+ "source": "dayscan",
+ "window": "per UTC day (closed-fleet 'returning' = paid the same seller the previous UTC day)",
+ "thresholds": {
+  "crawler_min_recipients": 20,
+  "small_seller_min_wallets": 20,
+  "closed_fleet_min_returning": 0.95,
+  "closed_fleet_min_exclusive": 0.95,
+  "one_pay_min_wallets": 50,
+  "one_pay_max_pays_per_wallet": 1.05
+ },
+ "buckets": {
+  "organic": 166.1,
+  "identified_non_organic": 755.36,
+  "unclassified_small_sellers": 1384.27
+ }
+}
