@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-22",
-  "window_end": "2026-12-29",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-22.json.gz, 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz)",
-  "data_sha256": "d681dab5e215314cd6551df4198ef02885287a13f9e1fff48970ed64cbebdc1b"
+  "window_start": "2026-12-23",
+  "window_end": "2026-12-30",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz)",
+  "data_sha256": "8f0500871467ec7f3eb1a531d5713ab1f3ed143aa69112293fa18e1886f46091"
  },
  "method": {
   "thresholds": [
@@ -63,11 +63,11 @@
   "counts": {
    "payments": 18,
    "distinct_outside_wallets": 13,
-   "returning_wallets": 1,
-   "returning_payments": 3
+   "returning_wallets": 2,
+   "returning_payments": 7
   },
-  "returning_wallet_share_by_payments": 0.166667,
-  "returning_wallet_share_by_wallets": 0.076923,
+  "returning_wallet_share_by_payments": 0.388889,
+  "returning_wallet_share_by_wallets": 0.153846,
   "crawler_payer_share_by_payments": 0.5,
   "crawler_payer_share_by_payers": 0.307692,
   "threshold_verdicts": [
@@ -75,7 +75,7 @@
     "threshold": "small_seller_20_wallet_bar_per_day",
     "window": "per_day",
     "aggregate": "max",
-    "observed": 3,
+    "observed": 4,
     "verdict": "below_bar"
    },
    {
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x32793f68dc2ea26bbc75eb900da120069e8b6d02",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "ce29303cd067a4fcc95e7b7ea1a99b44a3f2afb7f50bc80f81cd5cb50e9d80e4"
+  "payload_sha256": "ff0da192bfd5691d8c36ba8005965c8957845a91913c12864bb4d8597220cad6"
  }
 }
