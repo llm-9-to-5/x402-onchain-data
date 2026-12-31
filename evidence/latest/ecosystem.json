@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-23",
-  "window_end": "2026-12-30",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz)",
-  "data_sha256": "8f0500871467ec7f3eb1a531d5713ab1f3ed143aa69112293fa18e1886f46091"
+  "window_start": "2026-12-24",
+  "window_end": "2026-12-31",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz)",
+  "data_sha256": "f2918b90ef8f53640e1268db0cdb96098794616087a17417deee1c2bab562d99"
  },
  "method": {
   "thresholds": [
@@ -50,18 +50,18 @@
  },
  "result": {
   "buckets": {
-   "open_market_share": 0.105665,
-   "identified_non_organic_share": 0.417811,
-   "unclassified_share": 0.476524
+   "open_market_share": 0.099074,
+   "identified_non_organic_share": 0.410845,
+   "unclassified_share": 0.490081
   },
   "headline": {
-   "outside_open_market_share": 0.894335,
-   "caveat": "Sum of daily waterfalls over 7 UTC days, USD-weighted ($18,405 total, $1,945 open-market). Only identified_non_organic_share (contest, crawler probes, closed fleets, one-payment-per-wallet sellers) is asserted non-organic; unclassified_share is sellers below 20 non-crawler wallets that day and likely includes real business customers."
+   "outside_open_market_share": 0.900926,
+   "caveat": "Sum of daily waterfalls over 7 UTC days, USD-weighted ($17,934 total, $1,777 open-market). Only identified_non_organic_share (contest, crawler probes, closed fleets, one-payment-per-wallet sellers) is asserted non-organic; unclassified_share is sellers below 20 non-crawler wallets that day and likely includes real business customers."
   }
  },
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/ecosystem",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "68a4210471566e7349accb2c5703ef568fdb8f5253270cc7e57f53574130c59e"
+  "payload_sha256": "742e66aeae3a26848aa9f697f517b5365190e21591930d52e3d24740871fa791"
  }
 }

@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-23",
-  "window_end": "2026-12-30",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-23.json.gz, 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz)",
-  "data_sha256": "8f0500871467ec7f3eb1a531d5713ab1f3ed143aa69112293fa18e1886f46091"
+  "window_start": "2026-12-24",
+  "window_end": "2026-12-31",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz)",
+  "data_sha256": "f2918b90ef8f53640e1268db0cdb96098794616087a17417deee1c2bab562d99"
  },
  "method": {
   "thresholds": [
@@ -61,15 +61,15 @@
  "evidence": {
   "payTo": "0xe30f9cf88d8aa89b7265685318a7ab085d8e4b85",
   "counts": {
-   "payments": 376,
+   "payments": 357,
    "distinct_outside_wallets": 9,
    "returning_wallets": 4,
-   "returning_payments": 310
+   "returning_payments": 342
   },
-  "returning_wallet_share_by_payments": 0.824468,
+  "returning_wallet_share_by_payments": 0.957983,
   "returning_wallet_share_by_wallets": 0.444444,
-  "crawler_payer_share_by_payments": 0.968085,
-  "crawler_payer_share_by_payers": 0.777778,
+  "crawler_payer_share_by_payments": 0.963585,
+  "crawler_payer_share_by_payers": 0.666667,
   "threshold_verdicts": [
    {
     "threshold": "small_seller_20_wallet_bar_per_day",
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0xe30f9cf88d8aa89b7265685318a7ab085d8e4b85",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "c7cc909ea99bc98d4d215e54e00d8ef15c1a5c63a96e2feb7d9a4880e6245fa6"
+  "payload_sha256": "c3c990ed3e02f3c915485ddbe13e6e0c49738181c5f3bf502224eac829c0a117"
  }
 }
