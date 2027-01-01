@@ -1,0 +1,97 @@
+{
+ "day": "2026-12-31",
+ "chain": "tempo",
+ "blocks": [
+  56461581,
+  56622873
+ ],
+ "total": 136.63,
+ "crawler_probes": 0.0,
+ "small_sellers": 42.55,
+ "round_trip_loops": 77.14,
+ "closed_fleets": 7.07,
+ "one_pay_per_wallet": 0.0,
+ "real": 9.87,
+ "payers": 2555,
+ "real_sellers": 4,
+ "real_wallets": 164,
+ "all_mpp_usd": 517.69,
+ "non_mpp_memo_transfers": 4052,
+ "top_real": [
+  {
+   "payTo": "0x4dfbc274fd84b67dfcb4b01a188c37ad28177a95",
+   "usd": 4.17,
+   "wallets": 48,
+   "returning": 0.0,
+   "exclusive": 1.0,
+   "servers": [
+    "cloud.trycorpus.ai"
+   ]
+  },
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 3.06,
+   "wallets": 75,
+   "returning": 0.33,
+   "exclusive": 0.47,
+   "servers": [
+    "coingecko.mpp.paywithlocus.com",
+    "deepseek.mpp.paywithlocus.com",
+    "mapbox.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0xc12b5d802da90d14a8b35dec1cfb6fd5ceede60b",
+   "usd": 2.62,
+   "wallets": 54,
+   "returning": 0.15,
+   "exclusive": 0.56,
+   "servers": [
+    "graph.codex.io"
+   ]
+  },
+  {
+   "payTo": "0x4bafaae3442454bce41b51877017170d2d461ebe",
+   "usd": 0.02,
+   "wallets": 21,
+   "returning": 0.95,
+   "exclusive": 0.1,
+   "servers": [
+    "funding-rates.data-mpp.cloud"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 1717,
+  "usd": 65.69,
+  "payers": 16,
+  "top": [
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 58.31
+   },
+   {
+    "payTo": "0x76b366a65b29079ff353860fe34a1b62a0405922",
+    "name": "OpenRouter",
+    "usd": 5.25
+   },
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 2.1
+   },
+   {
+    "payTo": "0x518bf15af45668cdee47859c0549e2e569a662ab",
+    "name": "",
+    "usd": 0.02
+   },
+   {
+    "payTo": "0xd95c1942dce3c8622acdb0436b4bc9e93b3e0765",
+    "name": "",
+    "usd": 0.02
+   }
+  ]
+ }
+}
