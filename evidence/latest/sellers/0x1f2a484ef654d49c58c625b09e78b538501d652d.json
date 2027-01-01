@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-24",
-  "window_end": "2026-12-31",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-24.json.gz, 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz)",
-  "data_sha256": "f2918b90ef8f53640e1268db0cdb96098794616087a17417deee1c2bab562d99"
+  "window_start": "2026-12-25",
+  "window_end": "2027-01-01",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz, 2026-12-31.json.gz)",
+  "data_sha256": "2f184dfc14e1de1ea844aa0c90d757ac6058b86d8235259138b6fa7649b9cf8b"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x1f2a484ef654d49c58c625b09e78b538501d652d",
   "counts": {
-   "payments": 33,
+   "payments": 26,
    "distinct_outside_wallets": 3,
-   "returning_wallets": 2,
-   "returning_payments": 32
+   "returning_wallets": 1,
+   "returning_payments": 18
   },
-  "returning_wallet_share_by_payments": 0.969697,
-  "returning_wallet_share_by_wallets": 0.666667,
-  "crawler_payer_share_by_payments": 0.030303,
+  "returning_wallet_share_by_payments": 0.692308,
+  "returning_wallet_share_by_wallets": 0.333333,
+  "crawler_payer_share_by_payments": 0.038462,
   "crawler_payer_share_by_payers": 0.333333,
   "threshold_verdicts": [
    {
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x1f2a484ef654d49c58c625b09e78b538501d652d",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "9de3cb57be3a8d0ceb4929347c2181094e13a2ae474828cccfff56ef6bcd2aea"
+  "payload_sha256": "b41d55062c76e2a2e3c604a0a9ba83341682d88b95d5a0c8c964c9ccedf79321"
  }
 }
