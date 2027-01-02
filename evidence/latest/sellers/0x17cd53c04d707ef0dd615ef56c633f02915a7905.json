@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-25",
-  "window_end": "2027-01-01",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz, 2026-12-31.json.gz)",
-  "data_sha256": "2f184dfc14e1de1ea844aa0c90d757ac6058b86d8235259138b6fa7649b9cf8b"
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-02",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz, 2026-12-31.json.gz, 2027-01-01.json.gz)",
+  "data_sha256": "046daef2b6db1a5016981ee2bbaa64906e54fd6303e37d5d3d651d565f3f385e"
  },
  "method": {
   "thresholds": [
@@ -61,14 +61,14 @@
  "evidence": {
   "payTo": "0x17cd53c04d707ef0dd615ef56c633f02915a7905",
   "counts": {
-   "payments": 5876,
-   "distinct_outside_wallets": 5873,
+   "payments": 5869,
+   "distinct_outside_wallets": 5866,
    "returning_wallets": 0,
    "returning_payments": 0
   },
   "returning_wallet_share_by_payments": 0,
   "returning_wallet_share_by_wallets": 0,
-  "crawler_payer_share_by_payments": 0.000681,
+  "crawler_payer_share_by_payments": 0.000682,
   "crawler_payer_share_by_payers": 0.000341,
   "threshold_verdicts": [
    {
@@ -81,7 +81,7 @@
    {
     "threshold": "small_seller_20_wallet_bar_series",
     "window": "whole_series",
-    "observed": 5873,
+    "observed": 5866,
     "verdict": "above_bar"
    }
   ]
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x17cd53c04d707ef0dd615ef56c633f02915a7905",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "e6f0e3836f86152ed5e9b21ddcb89b5c93de123b56667b86de6d3be2a6ff9da1"
+  "payload_sha256": "0c819067f0ef189ad00c762d266fe02e410ca9e376cdd4246ca5690198c93983"
  }
 }

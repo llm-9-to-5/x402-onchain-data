@@ -13,10 +13,10 @@
   "amount_cap_usd": 1,
   "utc_day_boundary": "00:00:00Z",
   "probe_level": "chain_read",
-  "window_start": "2026-12-25",
-  "window_end": "2027-01-01",
-  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-25.json.gz, 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz, 2026-12-31.json.gz)",
-  "data_sha256": "2f184dfc14e1de1ea844aa0c90d757ac6058b86d8235259138b6fa7649b9cf8b"
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-02",
+  "data_ref": "https://github.com/llm-9-to-5/x402-onchain-data/tree/main/pulse (files 2026-12-26.json.gz, 2026-12-27.json.gz, 2026-12-28.json.gz, 2026-12-29.json.gz, 2026-12-30.json.gz, 2026-12-31.json.gz, 2027-01-01.json.gz)",
+  "data_sha256": "046daef2b6db1a5016981ee2bbaa64906e54fd6303e37d5d3d651d565f3f385e"
  },
  "method": {
   "thresholds": [
@@ -62,12 +62,12 @@
   "payTo": "0x8cb59b1bffb39c130ab85a8177e93eae9ddbaf10",
   "counts": {
    "payments": 5,
-   "distinct_outside_wallets": 3,
+   "distinct_outside_wallets": 4,
    "returning_wallets": 1,
-   "returning_payments": 3
+   "returning_payments": 2
   },
-  "returning_wallet_share_by_payments": 0.6,
-  "returning_wallet_share_by_wallets": 0.333333,
+  "returning_wallet_share_by_payments": 0.4,
+  "returning_wallet_share_by_wallets": 0.25,
   "crawler_payer_share_by_payments": 1,
   "crawler_payer_share_by_payers": 1,
   "threshold_verdicts": [
@@ -81,7 +81,7 @@
    {
     "threshold": "small_seller_20_wallet_bar_series",
     "window": "whole_series",
-    "observed": 3,
+    "observed": 4,
     "verdict": "below_bar"
    }
   ]
@@ -89,6 +89,6 @@
  "verification": {
   "verify_endpoint": "https://nightshift-agent.solaris-organization.workers.dev/verify/evidence/0x8cb59b1bffb39c130ab85a8177e93eae9ddbaf10",
   "certifier_jwks": "https://nightshift-agent.solaris-organization.workers.dev/certifier/jwks.json",
-  "payload_sha256": "f0bf011c4258f3f57bbf4172d080af4e5e4f53419b9cf052e58070d039c21ca4"
+  "payload_sha256": "5c1fe6c8778a39a982941f53cba0a05806e537ca2348c9a6c4db62291270ed49"
  }
 }
