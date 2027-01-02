@@ -1,0 +1,99 @@
+{
+ "day": "2027-01-01",
+ "chain": "tempo",
+ "blocks": [
+  56622874,
+  56784126
+ ],
+ "total": 141.83,
+ "crawler_probes": 19.95,
+ "small_sellers": 36.56,
+ "round_trip_loops": 71.52,
+ "closed_fleets": 3.85,
+ "one_pay_per_wallet": 0.0,
+ "real": 9.95,
+ "payers": 2366,
+ "real_sellers": 4,
+ "real_wallets": 133,
+ "all_mpp_usd": 469.4,
+ "non_mpp_memo_transfers": 3400,
+ "top_real": [
+  {
+   "payTo": "0x4dfbc274fd84b67dfcb4b01a188c37ad28177a95",
+   "usd": 5.53,
+   "wallets": 49,
+   "returning": 0.0,
+   "exclusive": 1.0,
+   "servers": [
+    "cloud.trycorpus.ai"
+   ]
+  },
+  {
+   "payTo": "0x060b0fb0be9d90557577b3aee480711067149ff0",
+   "usd": 3.62,
+   "wallets": 73,
+   "returning": 0.36,
+   "exclusive": 0.42,
+   "servers": [
+    "coingecko.mpp.paywithlocus.com",
+    "perplexity.mpp.paywithlocus.com",
+    "edgar.mpp.paywithlocus.com"
+   ]
+  },
+  {
+   "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+   "usd": 0.78,
+   "wallets": 24,
+   "returning": 0.29,
+   "exclusive": 0.33,
+   "servers": [
+    "serper.mpp.tempo.xyz",
+    "openrouter.mpp.tempo.xyz",
+    "firecrawl.mpp.tempo.xyz"
+   ]
+  },
+  {
+   "payTo": "0x4bafaae3442454bce41b51877017170d2d461ebe",
+   "usd": 0.02,
+   "wallets": 22,
+   "returning": 0.95,
+   "exclusive": 0.14,
+   "servers": [
+    "funding-rates.data-mpp.cloud"
+   ]
+  }
+ ],
+ "method": "https://github.com/llm-9-to-5/nightshift-x402-worker/tree/main/tools/tempo",
+ "ousd": {
+  "charges": 1602,
+  "usd": 12.84,
+  "payers": 13,
+  "top": [
+   {
+    "payTo": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "name": "Taskmarket",
+    "usd": 10.1
+   },
+   {
+    "payTo": "0xca4e835f803cb0b7c428222b3a3b98518d4779fe",
+    "name": "Tempo hosted proxies (*.mpp.tempo.xyz)",
+    "usd": 2.62
+   },
+   {
+    "payTo": "0xa120a3f4ec0be47346aa6857da89877accc61125",
+    "name": "",
+    "usd": 0.12
+   },
+   {
+    "payTo": "0xd95c1942dce3c8622acdb0436b4bc9e93b3e0765",
+    "name": "",
+    "usd": 0.01
+   },
+   {
+    "payTo": "0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0",
+    "name": "agent402.tools",
+    "usd": 0.0
+   }
+  ]
+ }
+}
